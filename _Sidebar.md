@@ -3,13 +3,13 @@
     * [LEGO parts][3]
     * [How to buy][4]
     * [Using the pumps][5]
-* [Labware][6]
 * [Electronics][7]
     * [Hardware][8]
     * [Software][9]
 * [Pump Control Software][10]
     * [Compile][11]
     * [Run][12]
+* [Labware][6]
  
   [1]: Home
   [2]: Pumpy-Home
