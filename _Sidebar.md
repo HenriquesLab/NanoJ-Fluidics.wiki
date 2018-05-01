@@ -1,4 +1,4 @@
-* [NanoJ-Fluidics][1]
+* [Introduction to NanoJ-Fluidics][1]
 * [Pumpy McPumpface][2]
     * [LEGO parts][3]
     * [How to buy][4]
