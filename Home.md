@@ -15,7 +15,7 @@ This Wiki will provide all the information necessary for researchers to reproduc
   [1]: http://www.ucl.ac.uk/lmcb/users/ricardo-henriques
   [2]: http://www.ucl.ac.uk/lmcb/
   [3]: http://www.ucl.ac.uk/
-  [4]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/LEGO-pump-array
+  [4]: LEGO-pump-array/Home.md
   [5]: https://osf.io/568f3/
   [6]: https://osf.io/jkv5m/
   [7]: https://osf.io/mjnaq/
