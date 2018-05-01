@@ -6,15 +6,15 @@ The best way to view the pumps and see how they are assembled is by using [Lego 
 
 The pumps can either be built as stand-alone pumps or they can be multiplexed as an array.
 
-+ The file **Single pump.lxf** shows a single pump that can be used as is.
++ The file [**Single pump.lxf**][8] shows a single pump that can be used as is.
  
-+ The file **Four multiplexed pumps, no top cover.lx** shows four of the simple pumps which have been arranged as an array. The major difference is that a few support plates were added which allows the pumps to be rigidly attached to each other.
++ The file [**Four multiplexed pumps, no top cover.lx**][9] shows four of the simple pumps which have been arranged as an array. The major difference is that a few support plates were added which allows the pumps to be rigidly attached to each other.
 
-+ The support plates are shown separately in the file **Support Plates.lxf** and were designed to make the array more rigid and easier to move around.
++ The support plates are shown separately in the file [**Support Plates.lxf**][10] and were designed to make the array more rigid and easier to move around.
 
-+ To be able to stack arrays vertically, or to add a cover to the arrays, a few support structures need to be added to the pumps. The file **Single pump, with multiplexing supports.lxf** shows a single pump with these supports added.
++ To be able to stack arrays vertically, or to add a cover to the arrays, a few support structures need to be added to the pumps. The file [**Single pump, with multiplexing supports.lxf**][13] shows a single pump with these supports added.
 
-+ Once these supports have been added, a cover can be added. We use the same combination of plates as in **Support Plates.lxf**. This is shown in the file **Four multiplexed pumps with top cover.lxf**. Instead of the cover, one may simple stack another array on top, as shown in the file **Eight multiplexed pumps.lxf**.
++ Once these supports have been added, a cover can be added. We use the same combination of plates as in [**Support Plates.lxf**][10]. This is shown in the file [**Four multiplexed pumps with top cover.lxf**][11]. Instead of the cover, one may simple stack another array on top, as shown in the file [**Eight multiplexed pumps.lxf**][12].
 
 ### Why arrays of four? ###
 
@@ -47,9 +47,16 @@ To load syringes, we use rubber bands to help keep them in place. It's important
 
 
   [1]: http://ldd.lego.com
-  [2]: https://osf.io/pghmf/files/
+  [2]: Files/Lego%20Digital%20Designer
   [3]: https://osf.io/jkv5m/
-  [4]: https://osf.io/te82r/
-  [5]: https://mfr.osf.io/export?url=https://osf.io/2e7fv/?action=download%26direct%26mode=render&initialWidth=828&childId=mfrIframe&format=1200x1200.jpeg
-  [6]: https://mfr.osf.io/export?url=https://osf.io/avphm/?action=download%26direct%26mode=render&initialWidth=828&childId=mfrIframe&format=1200x1200.jpeg
+  [4]: Files/Pump%20Assembly.pdf
+  [5]: Files/planks.png
+  [6]: Files/extraPlank.png
   [7]: https://osf.io/jkv5m/wiki/Hardware/
+  [8]: Files/Lego%20Digital%20Designer/Single%20pump.lxf
+  [9]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
+  [10]: Files/Lego%20Digital%20Designer/Support%20Plates.lxf
+  [11]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
+  [12]: Files/Lego%20Digital%20Designer/Eight%20multiplexed%20pumps.lxf
+  [13]: Files/Lego%20Digital%20Designer/Single%20pump,%20with%20multiplexing%20supports.lxf
+  
