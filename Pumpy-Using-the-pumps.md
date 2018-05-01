@@ -28,7 +28,7 @@ To load a syringe onto the pumps:
 4. Adjust the linear actuators using the red axle shown above, until the plunger sits flush against the pump.
 5. Replace the plunger stopper.
 
-  [1]: https://osf.io/kpvx6/?action=download&direct&mode=render
+  [1]: Files/disengage.gif
   [2]: https://mfr.osf.io/export?url=https://osf.io/7a2d6/?action=download&direct&mode=render&initialWidth=818&childId=mfrIframe&format=1200x1200.jpeg
   [3]: https://mfr.osf.io/export?url=https://osf.io/vwm98/?action=download&direct&mode=render&initialWidth=818&childId=mfrIframe&format=1200x1200.jpeg
   
