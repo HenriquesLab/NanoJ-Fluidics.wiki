@@ -44,7 +44,7 @@ If you want to buy all parts from Brick Owl, we've made the following public lis
 
 
   [1]: Pumpy-LEGO-parts
-  [2]: https://osf.io/pghmf/files/
+  [2]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Files/Parts%20lists
   [3]: https://shop.lego.com/Pick-a-Brick
   [4]: https://www.brickowl.com
   [5]: https://www.bricklink.com/

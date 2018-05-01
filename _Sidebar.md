@@ -3,11 +3,24 @@
     * [LEGO parts][3]
     * [How to buy][4]
     * [Using the pumps][5]
-* [Electronic Controller]
+* [Labware][6]
+* [Electronics][7]
+    * [Hardware][8]
+    * [Software][9]
+* [Pump Control Software][10]
+    * [Compile][11]
+    * [Run][12]
  
   [1]: Home
-  [2]: Pumpy-McPumpface
+  [2]: Pumpy-Home
   [3]: Pumpy-LEGO-parts
   [4]: Pumpy-How-to-buy
   [5]: Pumpy-Using-the-pumps
+  [6]: Labware-Home
+  [7]: Electronics-Home
+  [8]: Electronics-Hardware
+  [9]: Electronics-Software
+  [10]: GUI-Home
+  [11]: GUI-Compile
+  [12]: GUI-Run
   
