@@ -43,7 +43,7 @@ If you want to buy all parts from Brick Owl, we've made the following public lis
 + [Parts to add support plates][10]
 
 
-  [1]: ./LEGO-parts.md
+  [1]: LEGO-parts
   [2]: https://osf.io/pghmf/files/
   [3]: https://shop.lego.com/Pick-a-Brick
   [4]: https://www.brickowl.com
