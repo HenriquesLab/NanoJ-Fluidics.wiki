@@ -14,7 +14,7 @@ Either task is simple and both are described in the [Adafruit website quite succ
 ### Installing cables on the shields ###
 
 Each shield can control up to 4 pumps. 
-There are 4 possible motor connections (M1-M4). Connectors M1 and M2 are one one side of the shield and connectors M3 and M4 are on the opposite side. These are marked directly on the shield as is visible on the image below. The image also shows the positive and negative leads on the connectors (there is an extra ground (gnd) connector, which is not used).
+There are 4 possible motor connections (M1-M4). Connectors M1 and M2 are on one side of the shield and connectors M3 and M4 are on the opposite side. These are marked directly on the shield as is visible on the image below. The image also shows the positive and negative leads on the connectors (there is an extra ground (gnd) connector, which is not used).
 
 ![][3]
 
