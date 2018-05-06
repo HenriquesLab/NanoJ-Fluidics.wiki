@@ -2,7 +2,7 @@
 
 Traditional microfluidics make use of [soft lythograpy][4]. For NanoJ-Fluidics, however, we sought to make the process as simple and flexible as possible for routine use. We settled on the simplest method possible: poking holes on the lid of a cell culture dish. However, if to simply try to pierce it with anything sharp or cutting, you might find the lid breaks and cracks. To solve this, we instead use heated syringe needles, as demonstrated in the below video:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zpQwSRnWrLo" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+[![Creating thread-holes for fluidic tubing using a bunsen burner](https://img.youtube.com/vi/zpQwSRnWrLo/0.jpg)](https://www.youtube.com/watch?v=zpQwSRnWrLo)
 
 ## Lab-ware ##
 
