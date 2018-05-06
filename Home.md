@@ -15,7 +15,7 @@ This Wiki will provide all the information necessary for researchers to reproduc
   [1]: http://www.ucl.ac.uk/lmcb/users/ricardo-henriques
   [2]: http://www.ucl.ac.uk/lmcb/
   [3]: http://www.ucl.ac.uk/
-  [4]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Pumpy-Home
-  [5]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Labware-Home
-  [6]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Electronics-Home
-  [7]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/GUI-Home
+  [4]: Pumpy-Home
+  [5]: Labware-Home
+  [6]: Electronics-Home
+  [7]: GUI-Home
