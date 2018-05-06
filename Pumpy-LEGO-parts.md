@@ -2,6 +2,12 @@
 
 The best way to view the pumps and see how they are assembled is by using [Lego Digital Designer][1]. This is a 3D application designed by Lego to help people design their own models before building them. We have created several different models for you to view in our [Files sections][2].
 
+There are several alternatives to Lego Digital Designer as well, each with different strengths and weaknesses:
+* Stud.io [14]
+* Bricksmith [15]
+* LeoCAD [16]
+* LDCAD [17]
+
 ## Single pumps versus arrays ##
 
 The pumps can either be built as stand-alone pumps or they can be multiplexed as an array.
@@ -59,4 +65,8 @@ To load syringes, we use rubber bands to help keep them in place. It's important
   [11]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
   [12]: Files/Lego%20Digital%20Designer/Eight%20multiplexed%20pumps.lxf
   [13]: Files/Lego%20Digital%20Designer/Single%20pump,%20with%20multiplexing%20supports.lxf
+  [14]: https://studio.bricklink.com/
+  [15]: http://bricksmith.sourceforge.net/
+  [16]: https://www.leocad.org/
+  [17]: http://www.melkert.net/LDCad
   
