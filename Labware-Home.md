@@ -1,12 +1,12 @@
 ## Fluidic connections ##
 
-Traditional microfluidics make use of [soft lythograpy][4]. For NanoJ-Fluidics, however, we sought to make the process as simple and flexible as possible for routine use. We therefore 
+Traditional microfluidics make use of [soft lythograpy][4]. For NanoJ-Fluidics, however, we sought to make the process as simple and flexible as possible for routine use. We settled on the simplest method possible: poking holes on the lid of a cell culture dish. However, if to simply try to pierce it with anything sharp or cutting, you might find the lid breaks and cracks. To solve this, we instead use heated syringe needles, as demonstrated in the below video:
 
 ## Lab-ware ##
 
 ### Cell culture dishes ###
 
-We prefer dishes that self-lock like the Ibidi dishes.
+We prefer dishes that self-lock like the Ibidi dishes:
 
 https://ibidi.com/dishes/176--dish-35-mm-high-glass-bottom.html
 
