@@ -6,7 +6,7 @@ The pumps are designed for relatively slow movement, to allow for small volumes 
 
 To manually move the linear actuators, the motor needs to be disengaged. The animation below shows how this is done. We pull away the axle that connects the motors to the speed reducing gears, freeing the gears to be moved manually.
 
-*The motor doesn't need to be removed for this. It disappears in the animation just to be able to see how the axle is moved.*
+*The motor doesn't need to be removed for this (and in fact, can't be). It disappears in the animation just to be able to see how the axle is moved.*
 
 ![][1]
 
