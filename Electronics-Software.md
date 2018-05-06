@@ -28,5 +28,5 @@ The commands use the notation:
 
   [1]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/DCPumpController.rar
   [2]: https://www.arduino.cc/en/Main/Software
-  [3]: https://www.arduino.cc/en/Main/Howto
+  [3]: https://www.arduino.cc/en/Guide/ArduinoUno#toc6
   [4]: GUI-Home
