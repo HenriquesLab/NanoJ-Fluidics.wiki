@@ -3,13 +3,16 @@
 The best way to view the pumps and see how they are assembled is by using [Lego Digital Designer][1]. This is a 3D application designed by Lego to help people design their own models before building them. We have created several different models for you to view in our [Files sections][2].
 
 There are several alternatives to Lego Digital Designer as well, each with different strengths and weaknesses:
-
+* [Stud.io][studio]
+* [Bricksmith][bs]
+* [LeoCAD][leoc]
+* [LDCAD][ldc]
 
 ## Single pumps versus arrays ##
 
 The pumps can either be built as stand-alone pumps or they can be multiplexed as an array.
 
-+ The file [**Single pump.lxf**][8] shows a single pump that can be used as is.
++ The file [**Single pump.lxf**][single_pump] shows a single pump that can be used as is.
  
 + The file [**Four multiplexed pumps, no top cover.lx**][9] shows four of the simple pumps which have been arranged as an array. The major difference is that a few support plates were added which allows the pumps to be rigidly attached to each other.
 
@@ -56,14 +59,14 @@ To load syringes, we use rubber bands to help keep them in place. It's important
   [5]: Files/planks.png
   [6]: Files/extraPlank.png
   [7]: Electronics-Hardware#installing-cables-on-the-pumps
-  [8]: NanoJ-Fluidics/Files/Lego Digital Designer/Single pump.lxf
+  [single_pump]: NanoJ-Fluidics/Files/Lego Digital Designer/Single pump.lxf
   [9]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
   [10]: Files/Lego%20Digital%20Designer/Support%20Plates.lxf
   [11]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
   [12]: Files/Lego%20Digital%20Designer/Eight%20multiplexed%20pumps.lxf
   [13]: Files/Lego%20Digital%20Designer/Single%20pump,%20with%20multiplexing%20supports.lxf
-  [14]: https://studio.bricklink.com/
-  [15]: http://bricksmith.sourceforge.net/
-  [16]: https://www.leocad.org/
-  [17]: http://www.melkert.net/LDCad
+  [studio]: https://studio.bricklink.com/
+  [bs]: http://bricksmith.sourceforge.net/
+  [leoc]: https://www.leocad.org/
+  [ldc]: http://www.melkert.net/LDCad
   
