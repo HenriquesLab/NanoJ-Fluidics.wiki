@@ -7,9 +7,13 @@ Once all shields are soldered and stacked onto the Arduino, [the firmware][1] ne
 3. Start the Arduino IDE and open .ino file provided in the above download
 4. Upload the firmware using the instructions called ["Upload a program"][3] on the Arduino website.
 
-### Sending commands ###
+### User control ###
 
-Once the firmware is installed, the controllers are fully installed. They can now be either controlled using the [NanoJ-Fluidics Graphical User Interface][4], or they can be controlled directly using the serial commands described below.
+Once the firmware is installed, the controllers are fully installed. They can now be either controlled using the [NanoJ-Fluidics Graphical User Interface][4] or they can be controlled directly using serial commands.
+
+### Serial control ###
+
+After establishing a serial connection to the Arduino controller ([using the IDE][5], for example), it will respond to the below commands accordingly.
 
 * g = Get status of all pumps
 * a = stop all pumps
@@ -30,3 +34,4 @@ The commands use the notation:
   [2]: https://www.arduino.cc/en/Main/Software
   [3]: https://www.arduino.cc/en/Guide/ArduinoUno#toc5
   [4]: GUI-Home
+  [5]: https://www.arduino.cc/en/Guide/Environment#toc12
