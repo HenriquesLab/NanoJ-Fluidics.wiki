@@ -6,4 +6,4 @@ These pages describe the LEGO-parts themselves, how to buy them and how to assem
 
   [1]: Pumpy-LEGO-parts
   [2]: Pumpy-How-to-buy
-  [3]: https://osf.io/pghmf/wiki/Using%20the%20pumps/
+  [3]: Pumpy-Using-the-pumps
