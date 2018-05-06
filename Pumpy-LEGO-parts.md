@@ -51,22 +51,20 @@ When building the pumps, do not include this piece or the linear actuators will 
 
 To load syringes, we use rubber bands to help keep them in place. It's important to buy a bag of rubber bands ahead of time.
 
-
-  [1]: http://ldd.lego.com/download
-  [2]: NanoJ-Fluidics\Files/Lego%20Digital%20Designer
-  [3]: Electronics-Home
-  [4]: NanoJ-Fluidics\Files/Pump%20Assembly.pdf
-  [5]: NanoJ-Fluidics/Files/planks.png
-  [6]: NanoJ-Fluidics/Files/extraPlank.png
-  [7]: Electronics-Hardware#installing-cables-on-the-pumps
-  [8]: NanoJ-Fluidics/Files/Lego Digital Designer/Single pump.lxf
-  [9]: NanoJ-Fluidics/Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
-  [10]: NanoJ-Fluidics/Files/Lego%20Digital%20Designer/Support%20Plates.lxf
-  [11]: NanoJ-Fluidics/Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
-  [12]: NanoJ-Fluidics/Files/Lego%20Digital%20Designer/Eight%20multiplexed%20pumps.lxf
-  [13]: NanoJ-Fluidics/Files/Lego%20Digital%20Designer/Single%20pump,%20with%20multiplexing%20supports.lxf
-  [studio]: https://studio.bricklink.com/
-  [bs]: http://bricksmith.sourceforge.net/
-  [leoc]: https://www.leocad.org/
-  [ldc]: http://www.melkert.net/LDCad
-  
+   [1]: http://ldd.lego.com
+   [2]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Files/Lego%20Digital%20Designer
+   [3]: https://osf.io/jkv5m/
+   [4]: Files/Pump%20Assembly.pdf
+   [5]: Files/planks.png
+   [6]: Files/extraPlank.png
+   [7]: https://osf.io/jkv5m/wiki/Hardware/
+   [8]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Single%20pump.lxf
+   [9]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
+   [10]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Support%20Plates.lxf
+   [11]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
+   [12]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Eight%20multiplexed%20pumps.lxf
+   [13]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Single%20pump,%20with%20multiplexing%20supports.lxf
+   [studio]: https://studio.bricklink.com/
+   [bs]: http://bricksmith.sourceforge.net/
+   [leoc]: https://www.leocad.org/
+   [ldc]: http://www.melkert.net/LDCad
