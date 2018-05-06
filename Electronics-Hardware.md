@@ -1,6 +1,6 @@
 # Installing the shields #
 
-In our configuration, we are powering the Arduino, shields and and Lego motors using a single power supply. To do this, each shield must have the Power Jumper set. A jumper comes with each shield and must be set as shown in the below picture:
+In our configuration, we are powering the Arduino, shields and Lego motors using a single power supply. To do this, each shield must have the Power Jumper set. A jumper comes with each shield and must be set as shown in the below picture:
 
 ![][1]
 
