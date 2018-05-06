@@ -42,7 +42,7 @@ Please follow the instructions on our [hardware][12] page, then follow the instr
   [6]: https://www.amazon.co.uk/Aukru-1000mA-Adapter-Charger-Arduino/dp/B017YW2FKY/ref=sr_1_1?ie=UTF8&qid=1510771408&sr=8-1&keywords=9v%201a%202.1mm
   [7]: https://www.amazon.co.uk/sourcingmap%C2%AE-Female-Jumper-Ribbon-Breadboard/dp/B01LZDZBAG/ref=sr_1_1?s=electronics&ie=UTF8&qid=1510842904&sr=1-1&keywords=50cm+male+female+jumper+wire
   [8]: https://www.adafruit.com/product/85
-  [9]: https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-headers
+  [9]: https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-headers#installing-terminal-blocks-and-more
   [10]: https://www.amazon.co.uk/Pieces-Rubber-Storage-Office-Supplies/dp/B071XL9KLP/ref=sr_1_1_sspa?s=officeproduct&ie=UTF8&qid=1510951776&sr=1-1-spons&keywords=rubber%20bands&psc=1
   [11]: https://www.adafruit.com/product/1150
   [12]: Electronics-Hardware
