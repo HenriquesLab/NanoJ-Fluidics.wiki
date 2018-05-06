@@ -51,7 +51,7 @@ When building the pumps, do not include this piece or the linear actuators will 
 
 To load syringes, we use rubber bands to help keep them in place. It's important to buy a bag of rubber bands ahead of time.
 
-   [1]: http://ldd.lego.com
+   [1]: http://ldd.lego.com/download
    [2]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Files/Lego%20Digital%20Designer
    [3]: https://osf.io/jkv5m/
    [4]: Files/Pump%20Assembly.pdf
