@@ -33,7 +33,7 @@ Buying parts on Brick Owl or Brick Link can have some disadvantages:
 + The sellers listed on the website may not have all the required parts, requiring one to buy from several sellers, each with different shipping costs and purchase minimums
 
 However:
-+ Parts can be substantially cheaper than buying directly from Lego.
++ Just as they can be expensive, parts can also be substantially cheaper than buying directly from Lego.
 + There are more colour choices for the parts, if that is desired.
 
 If you want to buy all parts from Brick Owl, we've made the following public lists:
