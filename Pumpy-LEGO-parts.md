@@ -59,13 +59,12 @@ To load syringes, we use rubber bands to help keep them in place. It's important
   [5]: Files/planks.png
   [6]: Files/extraPlank.png
   [7]: Electronics-Hardware#installing-cables-on-the-pumps
-  [single_pump]: NanoJ-Fluidics/Files/Lego Digital Designer/Single pump.lxf
-
   [9]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
   [10]: Files/Lego%20Digital%20Designer/Support%20Plates.lxf
   [11]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
   [12]: Files/Lego%20Digital%20Designer/Eight%20multiplexed%20pumps.lxf
   [13]: Files/Lego%20Digital%20Designer/Single%20pump,%20with%20multiplexing%20supports.lxf
+  [single_pump]: NanoJ-Fluidics/Files/Lego Digital Designer/Single pump.lxf
   [studio]: https://studio.bricklink.com/
   [bs]: http://bricksmith.sourceforge.net/
   [leoc]: https://www.leocad.org/
