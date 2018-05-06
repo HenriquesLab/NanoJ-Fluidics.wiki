@@ -10,7 +10,7 @@ Making the lid holes is a simple 3-step process, with a few tricks to it.
 The trick to this part is to wait a few seconds before piercing the lid. The video shows a lid that was made "too fast", so a lot of the plastic gets melted. If we wait a few seconds before, however, the needle won't be as hot and won't melt as much plastic. This results in holes with a more controlled size.
 3. Wait for the needle to cool down and then you can remove it. This is important as you can accidentally enlarge the hole or make a line of melted plastic on the lid. 
 
-The timing for steps 2 and 3 of the process will depend on the size of the needle and the type of plastic, but it requires only a few tries until someone can become confident with the process. After the holes have been made, the tubing can then be threaded through directly through the holes. We cut the ends of the tubing at an angle so they are easier to thread through (visible in the video).
+The timing for steps 2 and 3 of the process will depend on the size of the needle and the type of plastic, but it requires only a few tries until someone can become confident with the process. After the holes have been made, the tubing can then be threaded directly through the holes. We cut the ends of the tubing at an angle so they are easier to thread through (visible in the video).
 
 ## Lab-ware ##
 
