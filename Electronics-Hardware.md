@@ -26,7 +26,7 @@ In progress
 
 ### Shield stacking ###
 
-When using multiple shields, one final soldering step is required. As explained in the [Adafruit website][4], each should must have an address and this is set by soldering it into the shield. For the shields to work with the NanoJ-Optofluidics software, each shield must be numbered sequentially, starting from 0. So, if 3 shields are required, one shield will be shield 0, another will be shield 1 and the final one will be shield 2. The shields can be stacked in any order, regardless of its address but we prefer to place first shield 0, then shield 1 then shield 2, and so on, which facilitates identification.
+When using multiple shields, one final soldering step is required. As explained in the [Adafruit website][4], each should must have an address and this is set by soldering it into the shield. For the shields to work with the NanoJ-Fluidics software, each shield must be numbered sequentially, starting from 0. So, if 3 shields are required, one shield will be shield 0, another will be shield 1 and the final one will be shield 2. The shields can be stacked in any order, regardless of its address but we prefer to place first shield 0, then shield 1 then shield 2, and so on, which facilitates identification.
 
 ### Software ###
 
