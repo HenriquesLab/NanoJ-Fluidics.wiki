@@ -16,33 +16,35 @@ The timing for steps 2 and 3 of the process will depend on the size of the needl
 
 ## Lab-ware ##
 
+Below is a list of the materials we use and we know will work for you. But it is by no means definitive.
+
 ### Cell culture dishes ###
 
-We prefer dishes that self-lock like the Ibidi dishes:
-
-https://ibidi.com/dishes/176--dish-35-mm-high-glass-bottom.html
+We prefer dishes that self-lock like [Ibidi dishes][5]. This is because the tubing is held in place by the lid. If the lid is not attached, the weight of the tubing can be enough to tip it over. The self-locking dishes add a little bit of mass which helps to reduce this issue. We also prefer to image on stages that have clamps to maintain the dish and its lid in place. But some microscope stages only hold on to bottom part of the dish (like those on the Nikon Ti). Therefore, on these stages, having a self-locking lid helps to keep the lid and tubing in place.
 
 ### Tubing ###
 
-We use two types of tubing. One with small internal diameter (ID) for small volume syringes (1, 2 and 5 ml) and another for liquid removal as well as large volume syringes (10, 20 and 50 ml).
+We use two types of tubing. One with small internal diameter for small volume syringes (1, 2 and 5 ml) and another for liquid removal as well as large volume syringes (10, 20 and 50 ml).
 
-Small ID tubing:
+Small internal diameter tubing:
 [Cole Parmer, WZ-06460-10][1]
 
-Large ID tubing:
+Large internal diameter tubing:
 [Cole Parmer, WZ-06460-24][2]
+
+_Side note:_ The difference in diameter is because there is a maximum torque the motors can apply. The larger the ratio between the internal diameter of the syringe and the internal diameter of the tubing, the more torque the motor needs to apply. So, for the large diameter syringes, the tubing needs to have a larger internal diameter or the Lego motor will not be able to push on the plunger. The upshot is that larger diameter syringes will require a larger dead volume between them and the dish.
 
 ### Syringe needles ###
 
-We use 21G syringe needles ([VWR: 613-2023][3]) for the small ID tubing and 30G needles ([VWR: 613-2011][3]) for large ID tubing.
+We use 21G syringe needles ([VWR: 613-2023][3]) for the small internal diameter tubing and 30G needles ([VWR: 613-2011][3]) for large internal diameter tubing.
 
 ### Tested Syringes ###
 
 We have mostly used BD plastipak as well as Terumo plastic syringes.
 
-
   [1]: https://www.coleparmer.co.uk/i/masterflex-sc0025-lt-tygon-e-lab-ext-tubing-0-19mm-100ft/0646010
   [2]: https://www.coleparmer.co.uk/i/masterflex-tygon-e-lab-ext-tubing-0-76mm-100ft/0646024
   [3]: https://uk.vwr.com/store/product/7210520/hypodermic-needles-fine-ject-for-single-use
   [4]: https://www.nature.com/protocolexchange/protocols/4049
+  [5]: https://ibidi.com/dishes/176--dish-35-mm-high-glass-bottom.html
   
