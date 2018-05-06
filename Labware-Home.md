@@ -4,7 +4,9 @@ Traditional microfluidics make use of [soft lythograpy][4]. For NanoJ-Fluidics, 
 
 [![Creating thread-holes for fluidic tubing using a bunsen burner](https://img.youtube.com/vi/zpQwSRnWrLo/0.jpg)](https://www.youtube.com/watch?v=zpQwSRnWrLo)
 
-Making the lid holes is a simple 3-step process, with a few tricks to it.
+This method allows several tubing connections to be made to a single cell culture dish. The tubing is held in place by friction, since we make the holes just a bit smaller than the outer diameter of the tubing.
+
+Making the holes on a lid is a simple 3-step process, with a few tricks to it.
 1. Using a bunsen burner, heat a syringe needle until it is red hot.
 2. Take the heated needle and pierce the lid while the needle is hot. Do not remove the needle yet, however. If the size of the needle is too small for the diameter of the tubing, the needle can be wiggled about to increase the size.
 The trick to this part is to wait a few seconds before piercing the lid. The video shows a lid that was made "too fast", so a lot of the plastic gets melted. If we wait a few seconds before, however, the needle won't be as hot and won't melt as much plastic. This results in holes with a more controlled size.
