@@ -53,9 +53,9 @@ To load syringes, we use rubber bands to help keep them in place. It's important
 
 
   [1]: http://ldd.lego.com/download
-  [2]: NanoJ-Fluidics/Files/Lego%20Digital%20Designer
-  [3]: NanoJ-Fluidics/Electronics-Home
-  [4]: NanoJ-Fluidics/Files/Pump%20Assembly.pdf
+  [2]: NanoJ-Fluidics\Files/Lego%20Digital%20Designer
+  [3]: Electronics-Home
+  [4]: NanoJ-Fluidics\Files/Pump%20Assembly.pdf
   [5]: NanoJ-Fluidics/Files/planks.png
   [6]: NanoJ-Fluidics/Files/extraPlank.png
   [7]: Electronics-Hardware#installing-cables-on-the-pumps
