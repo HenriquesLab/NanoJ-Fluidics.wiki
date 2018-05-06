@@ -9,7 +9,7 @@ Once all shields are soldered and stacked onto the Arduino, [the firmware][12] n
 
 ### Sending commands ###
 
-Once the firmware is installed, the controllers are fully installed. They can now be either controlled using the NanoJ Optofluidics GUI, or they can be controlled directly using the serial commands described below.
+Once the firmware is installed, the controllers are fully installed. They can now be either controlled using the NanoJ-Fluidics Graphical User Interface, or they can be controlled directly using the serial commands described below.
 
 * g = Get status of all pumps
 * a = stop all pumps
