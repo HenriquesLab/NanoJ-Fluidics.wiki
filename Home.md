@@ -17,5 +17,5 @@ This Wiki will provide all the information necessary for researchers to reproduc
   [3]: http://www.ucl.ac.uk/
   [4]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Pumpy-Home
   [5]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Labware-Home
-  [6]: https://osf.io/jkv5m/
+  [6]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Electronics-Home
   [7]: https://osf.io/mjnaq/
