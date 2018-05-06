@@ -3,10 +3,7 @@
 The best way to view the pumps and see how they are assembled is by using [Lego Digital Designer][1]. This is a 3D application designed by Lego to help people design their own models before building them. We have created several different models for you to view in our [Files sections][2].
 
 There are several alternatives to Lego Digital Designer as well, each with different strengths and weaknesses:
-* [Stud.io][14]
-* [Bricksmith][15]
-* [LeoCAD][16]
-* [LDCAD][17]
+
 
 ## Single pumps versus arrays ##
 
