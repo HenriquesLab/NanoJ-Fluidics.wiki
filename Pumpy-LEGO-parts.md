@@ -1,6 +1,6 @@
 ## 3D models ##
 
-The best way to view the pumps and see how they are assembled is by using [Lego Digital Designer][1]. This is a 3D application designed by Lego to help people to design their own models before building them. We have created several different models for you to view in our [Files sections][2].
+The best way to view the pumps and see how they are assembled is by using [Lego Digital Designer][1]. This is a 3D application designed by Lego to help people design their own models before building them. We have created several different models for you to view in our [Files sections][2].
 
 ## Single pumps versus arrays ##
 
@@ -47,16 +47,16 @@ To load syringes, we use rubber bands to help keep them in place. It's important
 
 
   [1]: http://ldd.lego.com
-  [2]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Files/Lego%20Digital%20Designer
-  [3]: https://osf.io/jkv5m/
+  [2]: Files/Lego%20Digital%20Designer
+  [3]: Electronics-Home
   [4]: Files/Pump%20Assembly.pdf
   [5]: Files/planks.png
   [6]: Files/extraPlank.png
-  [7]: https://osf.io/jkv5m/wiki/Hardware/
-  [8]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Single%20pump.lxf
-  [9]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
-  [10]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Support%20Plates.lxf
-  [11]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
-  [12]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Eight%20multiplexed%20pumps.lxf
-  [13]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Single%20pump,%20with%20multiplexing%20supports.lxf
+  [7]: Electronics-Hardware#installing-cables-on-the-pumps
+  [8]: Files/Lego%20Digital%20Designer/Single%20pump.lxf
+  [9]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
+  [10]: Files/Lego%20Digital%20Designer/Support%20Plates.lxf
+  [11]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
+  [12]: Files/Lego%20Digital%20Designer/Eight%20multiplexed%20pumps.lxf
+  [13]: Files/Lego%20Digital%20Designer/Single%20pump,%20with%20multiplexing%20supports.lxf
   
