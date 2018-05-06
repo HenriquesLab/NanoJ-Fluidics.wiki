@@ -2,7 +2,7 @@
 
 ### Dis/Engaging the motors ###
 
-The pumps are designed for relatively slow movement, to allow for small volumes to be injected. This means that whenever the syringe needs to be replaced it would take too long to have the linear actuators retract to allow the current syringe to be removed.
+The pumps are designed for relatively slow movement, to allow for small volumes to be injected. This means that whenever the syringe needs to be replaced it would take too long to have the linear actuators retract to allow the current syringe to be removed. Therefore, the pump design allows the linear actuators to be moved manually as well as automatically.
 
 To manually move the linear actuators, the motor needs to be disengaged. The animation below shows how this is done. We pull away the axle that connects the motors to the speed reducing gears, freeing the gears to be moved manually.
 
