@@ -12,7 +12,7 @@ There are several alternatives to Lego Digital Designer as well, each with diffe
 
 The pumps can either be built as stand-alone pumps or they can be multiplexed as an array.
 
-+ The file [**Single pump.lxf**][single_pump] shows a single pump that can be used as is.
++ The file [**Single pump.lxf**][8] shows a single pump that can be used as is.
  
 + The file [**Four multiplexed pumps, no top cover.lx**][9] shows four of the simple pumps which have been arranged as an array. The major difference is that a few support plates were added which allows the pumps to be rigidly attached to each other.
 
@@ -59,7 +59,7 @@ To load syringes, we use rubber bands to help keep them in place. It's important
   [5]: Files/planks.png
   [6]: Files/extraPlank.png
   [7]: Electronics-Hardware#installing-cables-on-the-pumps
-  [single_pump]: NanoJ-Fluidics/Files/Lego Digital Designer/Single pump.lxf
+  [8]: NanoJ-Fluidics/Files/Lego Digital Designer/Single pump.lxf
   [9]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
   [10]: Files/Lego%20Digital%20Designer/Support%20Plates.lxf
   [11]: Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps%20with%20top%20cover.lxf
