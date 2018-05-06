@@ -1,3 +1,7 @@
+## Fluidic connections ##
+
+Traditional microfluidics make use of [soft lythograpy][4]. For NanoJ-Fluidics, however, we sought to make the process as simple and flexible as possible for routine use. We therefore 
+
 ## Lab-ware ##
 
 ### Cell culture dishes ###
