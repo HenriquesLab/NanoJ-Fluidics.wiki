@@ -15,7 +15,7 @@ That should be all that is required to compile and run the code. The source incl
 ### Compiling and running in IntelliJ IDEA ###
 
 The project is prepared to compile and create the Jar files. You simply start the build process by pressing the button highlighted by the red box on the image below.
-
+![](NanoJ-Fluidics/Files/build.png)
 
 
 ### Dependencies ###
