@@ -4,7 +4,7 @@ If you would like to contribute to NanoJ-Fluidics, we provide here instructions 
 
 ### Environment ###
 
-The project was written entirely in Java and was built around the [Micro-Manager][micromanager] core library. We used [IntelliJ IDEA][intellij] to write and compile the project and as such we provide complete IntelliJ IDEA project files to enable developers to download the project and compile with no (or minimal) setup required. If you choose to use IntelliJ IDEA, all you have to do is:
+The project was written entirely in Java and was built around the [Micro-Manager][micromanager] core library. We used [IntelliJ IDEA][intellij] to write and compile the project and as such we provide a complete set of IntelliJ IDEA project files to enable developers to download the project and compile with no (or minimal) setup required. If you choose to use IntelliJ IDEA, all you have to do is:
 
 1. Clone the repository from the [Github repository][repo] into a directory on your file system.
 2. When starting IntelliJ, choose the option to `Open` an existing project.
