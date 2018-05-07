@@ -17,10 +17,30 @@ That should be all that is required to compile and run the code. The source incl
 To compile and create the Jar files, you simply start the build process by pressing the button highlighted by the red box on the image below. You can start the code as a stand-alone application from IntelliJ by pressing the button highlighted in blue (it will also compile and create new jars when you do so). The advantage of starting the application from IntelliJ is that all error output is printed directly on IntelliJ's log window, which helps debugging a lot.
 ![build][build]
 
-### Dependencies ###
+### Dependencies for other environments ###
 
-If you choose to compile the project using another environment, you will need to add the following dependencies:
-* 
+If you choose to compile the project using another environment, you will need to add a few dependencies.
+
+## Micro-Manager ##
+
+We use Micro-Manager's `CMMCore` object to perform serial communication. You will need the MMCoreJ.jar file in your classpath  and a few libraries.
+On Windows:
+* `MMCoreJ_wrap.dll`
+* `mmgr_dal_SerialManager.dll`
+On UNIX environments: 
+* `libmmgr_dal_SerialManager`
+* `libMMCoreJ_wrap.jnilib`
+
+While you can download and compile Micro-Manager yourself, it is a large project and it is easiest to simply install micro-manager and either link to the installation, or copy the relevant files.
+
+## Maven projects ##
+
+In addition, we use the below repositories, available through maven:
+* [com.neuronrobotics:nrjavaserial][nrserial]
+* [org.apache.commons:commons-lang3][commons-lang]
+
+If you would like to run the application as an ImageJ plugin, you will also need to have ImageJ as a dependency. It is also available through maven:
+* [gov.nih.imagej:imagej][imagej]
 
 ### NanoJ-Fluidics pump plugins ###
 
@@ -30,3 +50,6 @@ If you would like to control pumps other than the lego pumps and still use our G
 [intellij]: https://www.jetbrains.com/idea/
 [repo]: https://github.com/HenriquesLab/NanoJ-Fluidics
 [build]: Files/build.png
+[nrserial]: https://mvnrepository.com/artifact/com.neuronrobotics/nrjavaserial
+[commons-lang]: https://mvnrepository.com/artifact/org.apache.commons/commons-lang3
+[imagej]: https://mvnrepository.com/artifact/gov.nih.imagej/imagej
