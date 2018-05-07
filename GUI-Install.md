@@ -4,12 +4,39 @@ NanoJ-Fluidics provides a simple, but powerful graphical user interface (GUI) wh
 
 ### 1 - ImageJ Plugin ###
 
-1. First, download the IJ GUI file from our [Files](https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Files) section.
+1. Download the NanoJ-Fluidics_IJ.zip file from our [releases section][releases]
+2. Extract the contents from the zip file directly to the root of your ImageJ installation.
+3. You can access the GUI from the Plugins>NanoJ-Fluidics menu option.
 
 ### 2 - Micro-Manager Plugin ###
 
+1. Download the NanoJ-Fluidics_MM.zip file from our [releases section][releases]
+2. Extract the contents from the zip file directly to the root of your Micro-Manager installation.
+3. You can access the GUI from Micro-Manager window and choosing the Plugins>NanoJ-Fluidics menu option.
+
 ### 3 - Independent application ###
+
+0. Please ensure you have Java 8 installed.
+_Unfortunately, the stand-alone version is not compatible with Java 9 and up for the time being._
+1. Download the NanoJ-Fluidics.zip file from our [releases section][releases]
+2. Extract the contents from the zip file directly to a new directory on your file system.
+3. You can start the GUI by double-clicking the NanoJ-Fluidics.jar file.
+_If you have an issue where the GUI looks distorted, please read the below section._
+
+## High DPI scaling issue with the independent application ##
+
+There is an issue with Java and modern, high density displays, there the proportions of the GUI get distorted to the point of not being able to use the software.
+To solve this:
+1. Find where you have ``java.exe`` you installed.
+2. Right click -> Properties
+3. Go to Compatibility tab
+4. Check the ``Override high DPI scaling behavior`` option.
+5. Choose System for Scaling performed by ``**System**``
+
+If this is not enough to solve your issue, please start the program with the NanoJ-Fluidics.bat file instead of the .jar file.
 
 ## Testing ##
 
 If you would like to test the software, we provide a "Dummy" pump plugin, which allows you to use the software without having to connect to a real pump.
+
+[releases]: https://github.com/HenriquesLab/NanoJ-Fluidics/releases
