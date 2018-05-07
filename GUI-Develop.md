@@ -15,7 +15,7 @@ That should be all that is required to compile and run the code. The source incl
 ### Compiling and running in IntelliJ IDEA ###
 
 The project is prepared to compile and create the Jar files. You simply start the build process by pressing the button highlighted by the red box on the image below.
-![build][build]
+![build][1]
 
 
 ### Dependencies ###
@@ -27,4 +27,4 @@ If you would like to control pumps other than the lego pumps and still use our G
 [micromanager]: https://micro-manager.org/wiki/Micro-Manager_Programming%20Guide
 [intellij]: https://www.jetbrains.com/idea/
 [repo]: https://github.com/HenriquesLab/NanoJ-Fluidics
-[build]: Files\build.png
+[1]: https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/build.png?raw=true
