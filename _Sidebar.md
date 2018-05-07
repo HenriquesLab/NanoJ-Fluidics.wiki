@@ -7,8 +7,9 @@
     * [Hardware][8]
     * [Software][9]
 * [Pump Control Software][10]
-    * [Compile][11]
+    * [Install][11]
     * [Run][12]
+    * [Compile][13]
 * [Labware][6]
  
   [1]: Home
@@ -21,6 +22,7 @@
   [8]: Electronics-Hardware
   [9]: Electronics-Software
   [10]: GUI-Home
-  [11]: GUI-Compile
+  [11]: GUI-Install
   [12]: GUI-Run
+  [13]: GUI-Compile
   
