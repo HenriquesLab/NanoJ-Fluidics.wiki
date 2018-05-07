@@ -12,6 +12,12 @@ The project was written entirely in Java and was built around the [Micro-Manager
 
 That should be all that is required to compile and run the code. The source includes the few external libraries that are required and the file structure was designed to OS agnostic (_tested on Windows 7, 10 and Mac OSX_).
 
+### Compiling and running in IntelliJ IDEA ###
+
+The project is prepared to compile and create the Jar files. You simply start the build process by pressing the button highlighted by the red box on the image below.
+
+
+
 ### Dependencies ###
 
 ### NanoJ-Fluidics pump plugins ###
