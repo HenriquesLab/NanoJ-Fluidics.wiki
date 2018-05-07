@@ -14,7 +14,7 @@ NanoJ-Fluidics provides a simple, but powerful graphical user interface (GUI) wh
 2. Extract the contents from the zip file directly to the root of your Micro-Manager installation.
 3. You can access the GUI from Micro-Manager window and choosing the Plugins>NanoJ-Fluidics menu option.
 
-### 3 - As an Independent application ###
+### 3 - As a stand-alone application ###
 
 0. Please ensure you have Java 8 installed.
 _Unfortunately, the stand-alone version is not compatible with Java 9 and 10 for the time being._
@@ -23,7 +23,7 @@ _Unfortunately, the stand-alone version is not compatible with Java 9 and 10 for
 3. You can start the GUI by double-clicking the NanoJ-Fluidics.jar file.
 _If you have an issue where the GUI looks distorted, please read the below section._
 
-## High DPI scaling issue with the independent application ##
+## High DPI scaling issue when running as a stand-alone application ##
 
 There is an issue with Java and modern high pixel density displays. The high density results in the proportions of the GUI getting distorted to the point where it is not usable.
 To solve this:
