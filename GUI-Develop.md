@@ -15,7 +15,7 @@ That should be all that is required to compile and run the code. The source incl
 ### Compiling and running in IntelliJ IDEA ###
 
 To compile and create the Jar files, you simply start the build process by pressing the button highlighted by the red box on the image below. You can start the code as a stand-alone application from IntelliJ by pressing the button highlighted in blue (it will also compile and create new jars when you do so). The advantage of starting the application from IntelliJ is that all error output is printed directly on IntelliJ's log window, which helps debugging a lot.
-![build][1]
+![build][build]
 
 ### Dependencies ###
 
@@ -29,4 +29,4 @@ If you would like to control pumps other than the lego pumps and still use our G
 [micromanager]: https://micro-manager.org/wiki/Micro-Manager_Programming%20Guide
 [intellij]: https://www.jetbrains.com/idea/
 [repo]: https://github.com/HenriquesLab/NanoJ-Fluidics
-[1]: https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/build.png?raw=true
+[build]: Files/build.png
