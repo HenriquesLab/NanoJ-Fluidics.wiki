@@ -48,9 +48,9 @@ In addition, we use the below repositories, available through maven:
 If you would like to run the application as an ImageJ plugin, you will also need to have ImageJ as a dependency. It is also available through maven:
 * [gov.nih.imagej:imagej][imagej]
 
-## Pump Plugins ##
+## Developing Pump Plugins ##
 
-If you would like to control pumps other than the lego pumps and still use our GUI, you can. NanoJ-Fluidics uses a plugin system to enable anyone to extend the capabilities of the software to control any other pump.
+If you would like to control pumps other than the lego pumps and still use our GUI, you can. NanoJ-Fluidics uses a plugin system to enable anyone to extend the capabilities of the software to control any other pump. It is simpler to develop a plugin. All you need to do is to extend the 'nanoj.pumpControl.java.pumps.Pump' abstract class.
 
 [micromanager]: https://micro-manager.org/wiki/Micro-Manager_Programming%20Guide
 [intellij]: https://www.jetbrains.com/idea/
