@@ -27,4 +27,4 @@ If you would like to control pumps other than the lego pumps and still use our G
 [micromanager]: https://micro-manager.org/wiki/Micro-Manager_Programming%20Guide
 [intellij]: https://www.jetbrains.com/idea/
 [repo]: https://github.com/HenriquesLab/NanoJ-Fluidics
-[build]: Files/build.png
+[build]: Files\build.png
