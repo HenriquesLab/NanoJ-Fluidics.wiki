@@ -17,11 +17,11 @@ That should be all that is required to compile and run the code. The source incl
 To compile and create the Jar files, you simply start the build process by pressing the button highlighted by the red box on the image below. You can start the code as a stand-alone application from IntelliJ by pressing the button highlighted in blue (it will also compile and create new jars when you do so). The advantage of starting the application from IntelliJ is that all error output is printed directly on IntelliJ's log window, which helps debugging a lot.
 ![build][build]
 
-### Dependencies for other environments ###
+## Dependencies for other environments ##
 
 If you choose to compile the project using another environment, you will need to add a few dependencies.
 
-## Micro-Manager ##
+### Micro-Manager ###
 
 We use Micro-Manager's `CMMCore` object to perform serial communication. You will need the MMCoreJ.jar file in your classpath  and a few libraries.
 On Windows:
@@ -33,7 +33,7 @@ On UNIX environments:
 
 While you can download and compile Micro-Manager yourself, it is a large project and it is easiest to simply install micro-manager and either link to the installation, or copy the relevant files.
 
-## Maven projects ##
+### Additional dependencies ###
 
 In addition, we use the below repositories, available through maven:
 * [com.neuronrobotics:nrjavaserial][nrserial]
@@ -42,7 +42,7 @@ In addition, we use the below repositories, available through maven:
 If you would like to run the application as an ImageJ plugin, you will also need to have ImageJ as a dependency. It is also available through maven:
 * [gov.nih.imagej:imagej][imagej]
 
-### NanoJ-Fluidics pump plugins ###
+## Pump Plugins ##
 
 If you would like to control pumps other than the lego pumps and still use our GUI, you can. NanoJ-Fluidics uses a plugin system to enable anyone to extend the capabilities of the software to control any other pump.
 
