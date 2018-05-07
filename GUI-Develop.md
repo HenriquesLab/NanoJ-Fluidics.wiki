@@ -4,7 +4,7 @@ If you would like to contribute to NanoJ-Fluidics, we provide here instructions 
 
 ### Environment ###
 
-The project was written entirely in Java and was built around the [Micro-Manager][micromanager] core library. We used [IntelliJ IDEA][intellij] to write and compile the project and as such we provide a complete set of IntelliJ IDEA project files to enable developers to download the project and compile with no (or minimal) setup required. If you choose to use IntelliJ IDEA, all you have to do is:
+The project was written entirely in Java and was built around the [Micro-Manager][micromanager] core library. We used [IntelliJ IDEA][intellij] (which we just call IntelliJ) to write and compile the project and as such we provide a complete set of IntelliJ project files to enable developers to download the project and compile with no (or minimal) setup required. If you choose to use IntelliJ, all you have to do is:
 
 1. Clone the repository from the [Github repository][repo] into a directory on your file system.
 2. When starting IntelliJ, choose the option to `Open` an existing project.
@@ -14,11 +14,13 @@ That should be all that is required to compile and run the code. The source incl
 
 ### Compiling and running in IntelliJ IDEA ###
 
-The project is prepared to compile and create the Jar files. You simply start the build process by pressing the button highlighted by the red box on the image below.
+To compile and create the Jar files, you simply start the build process by pressing the button highlighted by the red box on the image below. You can start the code as a stand-alone application from IntelliJ by pressing the button highlighted in blue (it will also compile and create new jars when you do so). The advantage of starting the application from IntelliJ is that all error output is printed directly on IntelliJ's log window, which helps debugging a lot.
 ![build][1]
 
-
 ### Dependencies ###
+
+If you choose to compile the project using another environment, you will need to add the following dependencies:
+* 
 
 ### NanoJ-Fluidics pump plugins ###
 
