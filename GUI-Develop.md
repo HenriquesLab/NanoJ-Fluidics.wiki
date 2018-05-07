@@ -23,12 +23,12 @@ If you choose to compile the project using another environment, you will need to
 
 ### Micro-Manager ###
 
-We use Micro-Manager's `CMMCore` object to perform serial communication. While you can download and compile Micro-Manager yourself, it is a large project and it is easiest to simply install micro-manager and either link to the installation, or copy the relevant files. 
+We use Micro-Manager's `CMMCore` object to perform serial communication. We provide copies of all relevant files under the "Libraries" folder. If you wish to have a different copy to work with, you can download and compile Micro-Manager yourself. However, it is a large project and it is easiest to simply install micro-manager and either link to the installation, or copy the relevant files.
 
 You will need two of Micro-Manager's jar files:
 * `MMCoreJ.jar`
 * `MMJ_.jar`
-You will also need a few native libraries. Which ones you need will depend on your operating system.
+You will also need a few native library files. Which ones you need will depend on your operating system.
 On Windows:
 * `MMCoreJ_wrap.dll`
 * `mmgr_dal_SerialManager.dll`
