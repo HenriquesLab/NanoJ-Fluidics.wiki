@@ -31,7 +31,7 @@ To solve this:
 2. Right-click on the file and choose ``Properties``
 3. Go to the ``Compatibility`` tab
 4. Check the ``Override high DPI scaling behavior`` option.
-5. Choose ``System`` in the dropdown titled ``Scaling performed by``.
+5. In the dropdown titled ``Scaling performed by`, choose ``System``.
 
 If this is not enough to solve your issue, please start the program with the NanoJ-Fluidics.bat file instead of the .jar file.
 
