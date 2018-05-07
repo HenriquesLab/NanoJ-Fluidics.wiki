@@ -9,7 +9,8 @@
 * [Pump Control Software][10]
     * [Install][11]
     * [Run][12]
-    * [Compile][13]
+    * [Develop][13]
+    * [Other pumps][14]
 * [Labware][6]
  
   [1]: Home
@@ -25,4 +26,5 @@
   [11]: GUI-Install
   [12]: GUI-Run
   [13]: GUI-Compile
+  [14]: GUI-Plugins
   
