@@ -11,6 +11,8 @@ Once all shields are soldered and stacked onto the Arduino, [the firmware][1] ne
 
 Once the firmware is installed, the controllers are fully installed. They can now be either controlled using the [NanoJ-Fluidics Graphical User Interface][4] or they can be controlled directly using serial commands.
 
+For the pumps to inject liquid into a sample, however, you may want to check out our [lab-ware section][labware].
+
 ### Serial control ###
 
 After establishing a serial connection to the Arduino controller ([using the IDE][5], for example), it will respond to the below commands accordingly.
@@ -35,3 +37,4 @@ The commands use the notation:
   [3]: https://www.arduino.cc/en/Guide/ArduinoUno#toc5
   [4]: GUI-Home
   [5]: https://www.arduino.cc/en/Guide/Environment#toc12
+  [labware]: Labware-Home
