@@ -4,7 +4,7 @@ NanoJ-Fluidics provides a simple, but powerful graphical user interface (GUI) wh
 
 ### 1 - ImageJ Plugin ###
 
-The GUI can be installed in ImageJ by co
+1. First, download the IJ GUI file from our Files section.
 
 ### 2 - Micro-Manager Plugin ###
 
