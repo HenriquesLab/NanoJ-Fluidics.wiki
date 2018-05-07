@@ -1,20 +1,20 @@
 ## Installation instructions ##
 
-NanoJ-Fluidics provides a simple, but powerful graphical user interface (GUI) which can allow any user to control the Lego pumps (as well as other types of pumps) without having to program anything them selves. The GUI can be run in one of three ways.
+NanoJ-Fluidics provides a simple, but powerful graphical user interface (GUI) which can allow any user to control the Lego pumps (as well as other types of pumps) without having to program anything them selves. The GUI can be run in any one of three ways.
 
-### 1 - ImageJ Plugin ###
+### 1 - As an ImageJ Plugin ###
 
 1. Download the NanoJ-Fluidics_IJ.zip file from our [releases section][releases]
 2. Extract the contents from the zip file directly to the root of your ImageJ installation.
 3. You can access the GUI from the Plugins>NanoJ-Fluidics menu option.
 
-### 2 - Micro-Manager Plugin ###
+### 2 - As a Micro-Manager Plugin ###
 
 1. Download the NanoJ-Fluidics_MM.zip file from our [releases section][releases]
 2. Extract the contents from the zip file directly to the root of your Micro-Manager installation.
 3. You can access the GUI from Micro-Manager window and choosing the Plugins>NanoJ-Fluidics menu option.
 
-### 3 - Independent application ###
+### 3 - As an Independent application ###
 
 0. Please ensure you have Java 8 installed.
 _Unfortunately, the stand-alone version is not compatible with Java 9 and 10 for the time being._
