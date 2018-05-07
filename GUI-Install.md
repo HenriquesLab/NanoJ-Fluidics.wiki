@@ -25,7 +25,7 @@ _If you have an issue where the GUI looks distorted, please read the below secti
 
 ## High DPI scaling issue with the independent application ##
 
-There is an issue with Java and modern, high density displays, there the proportions of the GUI get distorted to the point of not being able to use the software.
+There is an issue with Java and modern high pixel density displays. The high density results in the proportions of the GUI getting distorted to the point where it is not usable.
 To solve this:
 1. Find where you have ``java.exe`` you installed.
 2. Right click -> Properties
