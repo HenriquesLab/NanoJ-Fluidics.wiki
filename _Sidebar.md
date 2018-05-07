@@ -25,6 +25,6 @@
   [10]: GUI-Home
   [11]: GUI-Install
   [12]: GUI-Run
-  [13]: GUI-Compile
+  [13]: GUI-Develop
   [14]: GUI-Plugins
   
