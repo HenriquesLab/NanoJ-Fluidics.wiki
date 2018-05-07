@@ -12,4 +12,4 @@ The GUI can be installed in ImageJ by co
 
 ## Testing ##
 
-If you would like to test the software, we provide a "Dummy" pump plugin, which allows you to use the software without having to connect to a COM port.
+If you would like to test the software, we provide a "Dummy" pump plugin, which allows you to use the software without having to connect to a real pump.
