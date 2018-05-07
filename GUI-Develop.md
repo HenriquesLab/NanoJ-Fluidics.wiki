@@ -28,10 +28,13 @@ We use Micro-Manager's `CMMCore` object to perform serial communication. We prov
 You will need two of Micro-Manager's jar files:
 * `MMCoreJ.jar`
 * `MMJ_.jar`
+
 You will also need a few native library files. Which ones you need will depend on your operating system.
+
 On Windows:
 * `MMCoreJ_wrap.dll`
 * `mmgr_dal_SerialManager.dll`
+
 On UNIX environments: 
 * `libmmgr_dal_SerialManager`
 * `libMMCoreJ_wrap.jnilib`
