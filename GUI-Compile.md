@@ -5,7 +5,7 @@ The project was written entirely in Java and was built around the [Micro-Manager
 
 ### NanoJ-Fluidics pump plugins ###
 
-If you would like to control pumps other than the lego pumps and still use our GUI, you can. NanoJ-Fluidics uses 
+If you would like to control pumps other than the lego pumps and still use our GUI, you can. NanoJ-Fluidics uses a plugin system to enable anyone to extend the capabilities of the software to control any other pump.
 
 [micromanager]: https://micro-manager.org/wiki/Micro-Manager_Programming%20Guide
 [intellij]: https://www.jetbrains.com/idea/
