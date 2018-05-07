@@ -1,6 +1,6 @@
 ## NanoJ-Fluidics GUI ##
 
-We provide a simple, but powerful user interface which can allow any user to control the Lego pumps (as well as other types of pumps) without having to code anything themselves. This section provides instructions on how to:
+We provide a simple, but powerful user interface which can allow any user to control the Lego pumps (as well as other types of pumps) without having to code anything themselves. The code is also organized to be able to be externally controlled for other java applications. This section provides instructions on how to:
 1. [Install the software][install]
 2. [Run and use the GUI][run]
 3. [Compile and develop NanoJ-Fluidics][develop]
