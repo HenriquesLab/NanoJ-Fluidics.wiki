@@ -38,11 +38,18 @@ If your protocol requires the sample medium to be withdrawn between each step (w
 
 One thing to note is that the time setting is different from the actual time it takes to withdraw liquid. This is in case users want to have a period of waiting before moving on to the next step. There is also a bit of a delay to send the serial command to start the pump so it's best to add a couple of seconds to wait for that as well.
 
-### Step list and defining steps ###
-At the middle of the GUI is the list of steps for the current protocol. For step you can define:
+### Step list ###
+At the middle of the GUI is the list of steps for the current protocol. Each step has 4 buttons at the left which allow you to reorder the list as required.
+* The _"Up"_ arrow button reorders the current step to precede the previous step (i.e. switch from position 2 to 1).
+* The _"Down"_ arrow button reorders the current step so it will be after the next step (i.e. switch from position 1 to 2).
+* The `+` button makes a duplicate of the current step (useful if you have lots of repetitive steps).
+* The `x` button removes the current step from the list.
+
+### Defining steps ###
+For each step you can define:
 1. A label to describe what the step will do (for your own reference)
 2. Whether or not to withdraw after. If the `Withdraw between steps?` checkbox is turned on, this checkbox allows you to define that you don't want this to happen for this particular step (for example, this is useful if you want to apply a drug during live imaging).
-3. Time to wait. This is the time from beginn
+3. Time to wait between steps. The time starts counting from beginning of starting pumping.
 
 [install]: GUI-Install
 [dpi]: GUI-Install#high-dpi-scaling-issue-when-running-as-a-stand-alone-application
