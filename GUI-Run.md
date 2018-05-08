@@ -37,7 +37,7 @@ At the middle of the GUI is the list of steps for the current protocol. Each ste
 ### Defining steps ###
 For each step you can define:
 1. A label to describe what the step will do (for your own reference)
-2. Whether or not to withdraw after. If the [`Withdraw between steps?` checkbox][withdraw] is turned on, this checkbox allows you to define that you don't want this to happen for this particular step (for example, this is useful if you want to apply a drug during live imaging).
+2. Whether or not to withdraw after. If the [`Withdraw between steps?`][withdraw] checkbox is turned on, this checkbox allows you to define that you don't want this to happen for this particular step (for example, this is useful if you want to apply a drug during live imaging).
 3. Time to wait between steps. The time starts counting from beginning of starting pumping.
 4. The pump that will do the pumping.
 5. The flow-rate in μl/sec.
@@ -69,4 +69,4 @@ You can load and save protocols from the top buttons, if you wish to reuse the s
 [install]: GUI-Install
 [dpi]: GUI-Install#high-dpi-scaling-issue-when-running-as-a-stand-alone-application
 [peri]: GUI-Run#peristaltic-pumps
-[withdraw]: GUI-Run##withdrawal-step
+[withdraw]: GUI-Run#withdrawal-step
