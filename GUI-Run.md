@@ -16,7 +16,7 @@ You can connect to as many controllers as you want, the GUI will identify them a
 ## Directly controlling a pump ##
 ![](Files/direct_control.png)
 
-The `Direct Pump Control` tab allows you to control a single pump directly. The pumps will be listed by the _sub-pump_ number as well as COM port, so you can identify which is which. The GUI need to know the size of the syringe to calculate the movement accordingly, so you have to choose the brand and size of syringe in the dropdown `Syringe`. The flow-rate will update accordingly and allow you to choose how fast/slow you want to go, how much volume to inject and whether to push on the plunger (`Inject`) or to pull on it (`Withdraw`). Finally, you can then start and stop the pump movement from the respective buttons.
+The `Direct Pump Control` tab allows you to control a single pump directly. The pumps will be listed by the _sub-pump_ number as well as COM port, so you can identify which is which. The GUI need to know the size of the syringe to calculate the movement accordingly, so you have to choose the brand and size of syringe in the dropdown `Syringe`. The flow-rate will update accordingly and allow you to choose how fast/slow you want to go, how much volume to inject and whether to push on the plunger (`Infuse`) or to pull on it (`Withdraw`). Finally, you can then start and stop the pump movement from the respective buttons.
 
 ## Creating a sequential protocol ##
 ![](Files/sequential.png)
