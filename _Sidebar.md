@@ -10,8 +10,7 @@
     * [Install][11]
     * [Run][12]
     * [Develop][13]
-    * [Other pumps][14]
-    * [External control][15]
+    * [External control][14]
 * [Labware][6]
  
   [1]: Home
@@ -27,5 +26,4 @@
   [11]: GUI-Install
   [12]: GUI-Run
   [13]: GUI-Develop
-  [14]: GUI-Plugins
-  [15]: GUI-External-Control
+  [14]: GUI-External-Control
