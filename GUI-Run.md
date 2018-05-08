@@ -27,17 +27,6 @@ As of the time of writing, the GUI assumes that all pumps are a syringe pump. If
 
 The `Sequential Protocol` tab is where you can create a protocol for a sequence of steps to be performed by the pumps.
 
-### Saving and Loading protocols ###
-You can load and save protocols from the top buttons, if you wish to reuse the same settings at a later time. 
-
-### Number of steps ###
-You can type the number of steps you want on the respective box or you can use the + and - sign buttons to increase or decrease the number of steps.
-
-### Withdrawal step ###
-If your protocol requires the sample medium to be withdrawn between each step (which is usually the case) you will want to turn on the checkbox to `Withdraw between steps?`. Just below it you can define the withdrawal settings here: time to wait for the step to finish, which pump to use, flow-rate and volume to inject. If the withdrawal pump is a peristaltic pump, [the information above also applies][peri].
-
-One thing to note is that the time setting is different from the actual time it takes to withdraw liquid. This is in case users want to have a period of waiting before moving on to the next step. There is also a bit of a delay to send the serial command to start the pump so it's best to add a couple of seconds to wait for that as well.
-
 ### Step list ###
 At the middle of the GUI is the list of steps for the current protocol. Each step has 4 buttons at the left which allow you to reorder the list as required.
 * The `▲` arrow button reorders the current step to precede the previous step (i.e. switch from position 2 to 1).
@@ -48,13 +37,21 @@ At the middle of the GUI is the list of steps for the current protocol. Each ste
 ### Defining steps ###
 For each step you can define:
 1. A label to describe what the step will do (for your own reference)
-2. Whether or not to withdraw after. If the `Withdraw between steps?` checkbox is turned on, this checkbox allows you to define that you don't want this to happen for this particular step (for example, this is useful if you want to apply a drug during live imaging).
+2. Whether or not to withdraw after. If the [`Withdraw between steps?` checkbox][withdraw] is turned on, this checkbox allows you to define that you don't want this to happen for this particular step (for example, this is useful if you want to apply a drug during live imaging).
 3. Time to wait between steps. The time starts counting from beginning of starting pumping.
 4. The pump that will do the pumping.
 5. The flow-rate in μl/sec.
 6. The brand and size of the syringe. This is important is it's how the flow-rate and time to pump are determined.
 7. The volume to pump in either μl or ml.
 8. Whether to push on the plunger and infuse the sample, or to pull on the plunger and withdraw liquid from the sample.
+
+### Number of steps ###
+You can type the number of steps you want on the respective box or you can use the + and - sign buttons to increase or decrease the number of steps.
+
+### Withdrawal step ###
+If your protocol requires the sample medium to be withdrawn between each step (which is usually the case) you will want to turn on the checkbox to `Withdraw between steps?`. Just below it you can define the withdrawal settings here: time to wait for the step to finish, which pump to use, flow-rate and volume to inject. If the withdrawal pump is a peristaltic pump, [the information above also applies][peri].
+
+One thing to note is that the time setting is different from the actual time it takes to withdraw liquid. This is in case users want to have a period of waiting before moving on to the next step. There is also a bit of a delay to send the serial command to start the pump so it's best to add a couple of seconds to wait for that as well.
 
 ### Reusing the same pump / Exchanging syringes ###
 
@@ -66,6 +63,10 @@ This check allows you to do two things: make sure the syringes are not empty bef
 
 Once the step list is defined you can start the protocol by pressing the `Start!` button at the top of the GUI. If you need to stop the whole sequence, press `Stop Sequence!`, but if you just want to stop the pumps without stopping the whole sequence, press `Stop pump!`.
 
+### Saving and Loading protocols ###
+You can load and save protocols from the top buttons, if you wish to reuse the same settings at a later time. 
+
 [install]: GUI-Install
 [dpi]: GUI-Install#high-dpi-scaling-issue-when-running-as-a-stand-alone-application
 [peri]: GUI-Run#peristaltic-pumps
+[withdraw]: GUI-Run##withdrawal-step
