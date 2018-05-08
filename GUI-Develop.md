@@ -53,7 +53,7 @@ If you would like to run the application as an ImageJ plugin, you will also need
 If you would like to control pumps other than the Lego pumps and still use our GUI, you can. NanoJ-Fluidics uses a plugin system to enable anyone to extend the capabilities of the software to control any type of pump. All you need to do is to extend the `nanoj.pumpControl.java.pumps.Pump` abstract class and implement `nanoj.pumpControl.java.pumps.PumpInterface`. The process is as follows:
 
 1. Create a new module that has the NanoJ-Fluidics code a a dependency.
-2. Write a new class that implements the methods in `PumpInterface`.
+2. Write a new class that extends `Pump` and implements the methods in `PumpInterface`.
 3. In the JAR file, you have to provide the following a manifest with the below structure:
 
 ```
