@@ -20,7 +20,7 @@ The `Direct Pump Control` tab allows you to control a single pump directly. The 
 
 ### Peristaltic pumps ###
 
-As of the time of writing, the GUI assumes that all pumps are a syringe pump. If you are using a peristaltic pump, choose `Peristaltic` as the syringe type. This will make the maximum flow-rate 1 ul/second. Therefore, if you tell the pump to inject "10 ul" it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
+As of the time of writing, the GUI assumes that all pumps are a syringe pump. If you are using a peristaltic pump, choose `Peristaltic` as the syringe type. This will make the maximum flow-rate 1 μl/second. Therefore, if you tell the pump to inject "10 μl" it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
 
 ## Creating a sequential protocol ##
 ![](Files/sequential.png)
@@ -50,6 +50,21 @@ For each step you can define:
 1. A label to describe what the step will do (for your own reference)
 2. Whether or not to withdraw after. If the `Withdraw between steps?` checkbox is turned on, this checkbox allows you to define that you don't want this to happen for this particular step (for example, this is useful if you want to apply a drug during live imaging).
 3. Time to wait between steps. The time starts counting from beginning of starting pumping.
+4. The pump that will do the pumping.
+5. The flow-rate in μl/sec.
+6. The brand and size of the syringe. This is important is it's how the flow-rate and time to pump are determined.
+7. The volume to pump in either μl or ml.
+8. Whether to push on the plunger and infuse the sample, or to pull on the plunger and withdraw liquid from the sample.
+
+### Reusing the same pump / Exchanging syringes ###
+
+If you use the same pump on more than one step, then the GUI will ask you to confirm whether you'd like to proceed before pumping a second time with the same pump. You can do this by pressing the  `Syringe Ready`/`Syringe Not Ready` button at the top of  the GUI. This is a toggle button, meaning you can toggle between ready/not-ready and the text will always display the current state.
+
+This check allows you to do two things: make sure the syringes are not empty before proceeding; and if you would like to refill the current syringe (or exchange for a new one with different contents), this allows you to do so.
+
+### Starting/Stopping ###
+
+Once the step list is defined you can start the protocol by pressing the `Start!` button at the top of the GUI. If you need to stop the whole sequence, press `Stop Sequence!`, but if you just want to stop the pumps without stopping the whole sequence, press `Stop pump!`.
 
 [install]: GUI-Install
 [dpi]: GUI-Install#high-dpi-scaling-issue-when-running-as-a-stand-alone-application
