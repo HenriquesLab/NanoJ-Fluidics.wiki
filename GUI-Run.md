@@ -20,7 +20,7 @@ The `Direct Pump Control` tab allows you to control a single pump directly. The 
 
 ### Peristaltic pumps ###
 
-As of the time of writing, the GUI assumes the all pumps are a syringe pump. If you are using a peristaltic pump, choose `Peristaltic` as the syringe type. This will make the maximum flow-rate as 1 ul/second and the 
+As of the time of writing, the GUI assumes the all pumps are a syringe pump. If you are using a peristaltic pump, choose `Peristaltic` as the syringe type. This will make the maximum flow-rate as 1 ul/second so if you tell the pump to inject "10 ul", it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
 
 ## Creating a sequential protocol ##
 ![](Files/sequential.png)
@@ -34,7 +34,10 @@ You can load and save protocols from the top buttons, if you wish to reuse the s
 You can type the number of steps you want on the respective box or you can use the + and - sign buttons to increase or decrease the number of steps.
 
 ### Withdrawal step ###
-A bit further down is a checkbox to `Withdraw between steps?`. If your protocol requires the sample medium to be withdrawn between each step (which is usually the case) you will want to keep this checkbox checked and you can define the withdrawal settings here: length of time and which pump to withdraw with and flow-rate. As of the time of writing, the GUI assumes the withdrawal pump is a syringe pump. If you are using a peristaltic pump, choose `Peristaltic` as the syringe type.
+A bit further down is a checkbox to `Withdraw between steps?`. If your protocol requires the sample medium to be withdrawn between each step (which is usually the case) you will want to keep this checkbox checked and you can define the withdrawal settings here: time to wait for the step to finish, which pump to use, flow-rate and volume to inject. If the withdrawal pump is a peristaltic pump, [the information above also applies][peri].
+
+One thing to note is that the time setting can be different from the actual time it takes to withdraw liquid. This is in case users want to have a period of waiting before moving on to the next step. There is also a bit of a delay to send the serial command to start the pump so it's best to add a couple of seconds to wait for that as well.
 
 [install]: GUI-Install
 [dpi]: GUI-Install#high-dpi-scaling-issue-when-running-as-a-stand-alone-application
+[peri]: GUI-Run#peristaltic-pumps
