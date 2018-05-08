@@ -54,11 +54,16 @@ If you would like to control pumps other than the Lego pumps and still use our G
 
 1. Create a new module that has the NanoJ-Fluidics code a a dependency.
 2. Write a new class that implements the methods in `PumpInterface`.
-3. In the JAR file, you have to provide the following files:
-`
-META-INF
-|-
-`
+3. In the JAR file, you have to provide the following a manifest with the below structure:
+
+```
++--META-INF
+|  +--services
+|  |  +--nanoj.pumpControl.java.pumps.Pump <- contents of this file are your Pump classes
+|  +--MANIFEST.MF
+```
+
+Aside from a standard manifest file, you'll have to provide a service provider identification file. This is a file that lists all classes that extend the `Pump` class. The file itself is named after the `nanoj.pumpControl.java.pumps.Pump` class and is placed in a subfolder called service. You can look at the `pumpControl` modules in our source code to see example projects.
 
 [micromanager]: https://micro-manager.org/wiki/Micro-Manager_Programming%20Guide
 [intellij]: https://www.jetbrains.com/idea/
