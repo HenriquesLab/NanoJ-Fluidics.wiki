@@ -4,13 +4,13 @@ NanoJ-Fluidics provides a simple, but powerful graphical user interface (GUI) wh
 
 ### 1 - As an ImageJ Plugin ###
 
-1. Download the NanoJ-Fluidics_IJ.zip file from our [releases section][releases]
+1. Download the `NanoJ-Fluidics_IJ.zip` file from our [releases section][releases]
 2. Extract the contents from the zip file directly to the root of your ImageJ installation.
 3. You can access the GUI from the Plugins>NanoJ-Fluidics menu option.
 
 ### 2 - As a Micro-Manager Plugin ###
 
-1. Download the NanoJ-Fluidics_MM.zip file from our [releases section][releases]
+1. Download the `NanoJ-Fluidics_MM.zip` file from our [releases section][releases]
 2. Extract the contents from the zip file directly to the root of your Micro-Manager installation.
 3. You can access the GUI from Micro-Manager window and choosing the Plugins>NanoJ-Fluidics menu option.
 
@@ -20,7 +20,7 @@ NanoJ-Fluidics provides a simple, but powerful graphical user interface (GUI) wh
 
 _Unfortunately, the stand-alone version is not compatible with Java 9 and 10 for the time being._
 
-1. Download the NanoJ-Fluidics.zip file from our [releases section][releases]
+1. Download the `NanoJ-Fluidics.zip` file from our [releases section][releases]
 2. Extract the contents from the zip file directly to a new directory on your file system.
 3. You can start the GUI by double-clicking the NanoJ-Fluidics.jar file.
 
