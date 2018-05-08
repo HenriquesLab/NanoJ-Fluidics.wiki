@@ -25,10 +25,13 @@ As of the time of writing, the GUI assumes the all pumps are a syringe pump. If 
 ## Creating a sequential protocol ##
 ![](Files/sequential.png)
 
-The `Sequential Protocol` tab is where you can create a protocol for a sequence of steps to be performed by the pumps. You can type the number of steps you want on the respective box or you can use the + and - sign buttons to increase or decrease the number of steps.
+The `Sequential Protocol` tab is where you can create a protocol for a sequence of steps to be performed by the pumps.
 
 ### Saving and Loading protocols ###
 You can load and save protocols from the top buttons, if you wish to reuse the same settings at a later time. 
+
+### Number of steps ###
+You can type the number of steps you want on the respective box or you can use the + and - sign buttons to increase or decrease the number of steps.
 
 ### Withdrawal step ###
 A bit further down is a checkbox to `Withdraw between steps?`. If your protocol requires the sample medium to be withdrawn between each step (which is usually the case) you will want to keep this checkbox checked and you can define the withdrawal settings here: length of time and which pump to withdraw with and flow-rate. As of the time of writing, the GUI assumes the withdrawal pump is a syringe pump. If you are using a peristaltic pump, choose `Peristaltic` as the syringe type.
