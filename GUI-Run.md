@@ -18,6 +18,10 @@ You can connect to as many controllers as you want, the GUI will identify them a
 
 The `Direct Pump Control` tab allows you to control a single pump directly. The pumps will be listed by the _sub-pump_ number as well as COM port, so you can identify which is which. The GUI need to know the size of the syringe to calculate the movement accordingly, so you have to choose the brand and size of syringe in the dropdown `Syringe`. The flow-rate will update accordingly and allow you to choose how fast/slow you want to go, how much volume to inject and whether to push on the plunger (`Infuse`) or to pull on it (`Withdraw`). Finally, you can then start and stop the pump movement from the respective buttons.
 
+### Peristaltic pumps ###
+
+As of the time of writing, the GUI assumes the all pumps are a syringe pump. If you are using a peristaltic pump, choose `Peristaltic` as the syringe type. This will make the maximum flow-rate as 1 ul/second and the 
+
 ## Creating a sequential protocol ##
 ![](Files/sequential.png)
 
