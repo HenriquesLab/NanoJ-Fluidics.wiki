@@ -63,7 +63,7 @@ If you would like to control pumps other than the Lego pumps and still use our G
 |  +--MANIFEST.MF
 ```
 
-Aside from a standard manifest file, you'll have to provide a service provider identification file. This is a file that lists all classes that extend the `Pump` class. The file itself is named after the `nanoj.pumpControl.java.pumps.Pump` class and is placed in a subfolder called service. You can look at the `pumpControl` modules in our source code to see example projects.
+Aside from a standard manifest file, you'll have to provide a service provider identification file. This is a file that lists all classes that extend the `Pump` class. The file itself is named after the `nanoj.pumpControl.java.pumps.Pump` class and is placed in a subfolder called service. You can look at the [`pumpControl`][pumpcontrol] modules in our source code to see example projects.
 
 [micromanager]: https://micro-manager.org/wiki/Micro-Manager_Programming%20Guide
 [intellij]: https://www.jetbrains.com/idea/
@@ -72,3 +72,4 @@ Aside from a standard manifest file, you'll have to provide a service provider i
 [nrserial]: https://mvnrepository.com/artifact/com.neuronrobotics/nrjavaserial
 [commons-lang]: https://mvnrepository.com/artifact/org.apache.commons/commons-lang3
 [imagej]: https://mvnrepository.com/artifact/gov.nih.imagej/imagej
+[pumpcontrol]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Pumps
