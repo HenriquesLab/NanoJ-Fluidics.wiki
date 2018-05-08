@@ -40,8 +40,8 @@ One thing to note is that the time setting is different from the actual time it 
 
 ### Step list ###
 At the middle of the GUI is the list of steps for the current protocol. Each step has 4 buttons at the left which allow you to reorder the list as required.
-* The _"Up"_ arrow button reorders the current step to precede the previous step (i.e. switch from position 2 to 1).
-* The _"Down"_ arrow button reorders the current step so it will be after the next step (i.e. switch from position 1 to 2).
+* The `▲` arrow button reorders the current step to precede the previous step (i.e. switch from position 2 to 1).
+* The `▼` button reorders the current step so it will be after the next step (i.e. switch from position 1 to 2).
 * The `+` button makes a duplicate of the current step (useful if you have lots of repetitive steps).
 * The `x` button removes the current step from the list.
 
