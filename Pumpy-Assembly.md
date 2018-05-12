@@ -11,6 +11,12 @@ In real life, these press down hard on the linear actuator, but Lego Digital Des
 
 ![][6]
 
+
+   [4]: Files/Pump%20Assembly.pdf
+   [5]: Files/planks.png
+   [6]: Files/extraPlank.png
+   [7]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Electronics-Hardware#installing-cables-on-the-pumps
+
 When building the pumps, do not include this piece or the linear actuators will not work properly.
 
 2. Before assembling pumps into an array, the motor connectors will need to be cut and stripped, as explained in our [Electronic Controller > Installing cables on the pumps][7] section.
