@@ -3,9 +3,10 @@
 Once all shields are soldered and stacked onto the Arduino, [the firmware][1] needs to be installed. To do this:
 
 1. Install the [Arduino IDE][2]
-2. Download and decompress [the firmware][1]
-3. Start the Arduino IDE and open .ino file provided in the above download
-4. Upload the firmware using the instructions called ["Upload a program"][3] on the Arduino website.
+2. Install the [Adafruit Motorshield Library][motor]
+3. Download and decompress [the firmware][1]
+4. Start the Arduino IDE and open .ino file provided in the above download
+5. Upload the firmware using the instructions called ["Upload a program"][3] on the Arduino website.
 
 ### User control ###
 
@@ -38,3 +39,4 @@ The commands use the notation:
   [4]: GUI-Home
   [5]: https://www.arduino.cc/en/Guide/Environment#toc12
   [labware]: Labware-Home
+  [motor]: https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-software
