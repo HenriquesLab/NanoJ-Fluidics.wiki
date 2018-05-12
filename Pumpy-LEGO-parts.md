@@ -35,10 +35,6 @@ Rubber bands are an integral part of the pumps. We use them to help keep syringe
    [ldd]: http://ldd.lego.com/download
    [files]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Files/Lego%20Digital%20Designer
    [3]: Electronics-Home
-   [4]: Files/Pump%20Assembly.pdf
-   [5]: Files/planks.png
-   [6]: Files/extraPlank.png
-   [7]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Electronics-Hardware#installing-cables-on-the-pumps
    [8]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Single%20pump.lxf
    [9]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Four%20multiplexed%20pumps,%20no%20top%20cover.lxf
    [10]: https://github.com/HenriquesLab/NanoJ-Fluidics/raw/master/Files/Lego%20Digital%20Designer/Support%20Plates.lxf
