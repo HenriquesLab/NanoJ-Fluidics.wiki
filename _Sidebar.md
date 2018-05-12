@@ -1,6 +1,7 @@
 * [Home][1]
 * [Pumpy McPumpface][2]
     * [LEGO parts][3]
+    * [Assembly][15]
     * [How to buy][4]
     * [Using the pumps][5]
 * [Electronics][7]
