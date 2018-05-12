@@ -1,6 +1,6 @@
 ## 3D models ##
 
-The best way to view the pumps and see how they are assembled is by using [Lego Digital Designer][1]. This is a 3D application designed by Lego to help people design their own models before building them. We have created several different models for you to view in our [Files sections][2].
+The best way to view the pumps and see how they are assembled is by using [Lego Digital Designer][ldd]. This is a 3D application designed by Lego to help people design their own models before building them. We have created several different models for you to view in our [Files sections][files].
 
 There are several alternatives to Lego Digital Designer as well, each with different strengths and weaknesses:
 * [Stud.io][studio]
@@ -32,8 +32,8 @@ We tend to make arrays of four because:
 
 Rubber bands are an integral part of the pumps. We use them to help keep syringes in place when they are loaded on the pumps. It's important to buy a bag of rubber bands ahead of time.
 
-   [1]: http://ldd.lego.com/download
-   [2]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Files/Lego%20Digital%20Designer
+   [ldd]: http://ldd.lego.com/download
+   [files]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/Files/Lego%20Digital%20Designer
    [3]: Electronics-Home
    [4]: Files/Pump%20Assembly.pdf
    [5]: Files/planks.png
