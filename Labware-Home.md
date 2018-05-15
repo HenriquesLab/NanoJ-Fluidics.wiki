@@ -36,7 +36,7 @@ _Side note:_ The difference in diameter is because there is a maximum torque the
 
 ### Syringe needles ###
 
-We use 21G syringe needles ([VWR: 613-2023][3]) for the small internal diameter tubing and 30G needles ([VWR: 613-2011][3]) for large internal diameter tubing.
+We use 30G syringe needles ([VWR: 613-2011][3]) for the small internal diameter tubing and 21G needles ([VWR: 613-2023][3]) for large internal diameter tubing.
 
 ### Tested Syringes ###
 
