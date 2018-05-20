@@ -18,7 +18,9 @@ There are 4 possible motor connections (M1-M4). Connectors M1 and M2 are on one 
 
 ![][3]
 
-To connect each shield to a pump, we first take two male-female jumper wires and cut them in half. Then, using a small Phillips head screwdriver, the male half is fitted to the negative connector and the female half is fitted to the positive connector.
+To connect each shield to a pump, we first take two female-female jumper wires and cut them in half. Then, using a small Phillips head screwdriver, fit one half of the wire to one of the connection ports on the motor shield.
+
+![][wiringArduino]
 
 ### Installing cables on the pumps ###
 
@@ -50,4 +52,5 @@ You may now proceed to the [software installation][5] portion of the wiki.
   [4]: https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/stacking-shields
   [5]: Electronics-Software
   [wiringPumps]: Files/WiringPumps.png
+  [wiringArduino]: Files/wiringArduino.png
   
