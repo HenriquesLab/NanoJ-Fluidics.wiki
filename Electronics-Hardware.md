@@ -29,7 +29,7 @@ The ribbon connector that comes with the lego pumps will have to be cut and wire
 ![][wiringPumps]
 
 1. First, cut the Lego connector at the end of the ribbon cable.
-2. The ribon cable consists of 4 smaller cables. Separate the ends of the cable from one another using a cutting device (like a scissor).
+2. The ribbon cable consists of 4 smaller cables. Separate the ends of the cable from one another using a cutting device (like a pair of scissors).
 3. The two outer cables are unused by us so we peel them and cut them out.
 4. Peel the two middle cables away from each other.
 5. Strip the ends of the cables. This is easy to do by first knicking the ends with a cutting device (like, say, the scissors mentioned above).
