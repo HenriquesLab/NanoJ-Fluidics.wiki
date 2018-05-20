@@ -16,7 +16,7 @@ For the pumps to inject liquid into a sample, however, you may want to check out
 
 ### Serial control ###
 
-After establishing a serial connection to the Arduino controller ([using the IDE][5], for example), it will respond to the below commands accordingly.
+After establishing a serial connection (baud-rate 57600) to the Arduino controller ([using the IDE][5], for example), it will respond to the below commands accordingly.
 
 * g = Get status of all pumps
 * a = stop all pumps
