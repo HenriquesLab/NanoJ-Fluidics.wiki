@@ -34,5 +34,5 @@ Single pumps tend not to be able to keep the large syringes (>10ml) in place. Ho
 
   [pumpAssembly]: Pumpy-Assembly
   [syringes]: Files/syringes.png
-  [software]: Electronics-Software
+  [software]: GUI-Run
   
