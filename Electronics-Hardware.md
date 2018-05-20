@@ -38,6 +38,8 @@ The ribbon connector that comes with the lego pumps will have to be cut and wire
 8. Solder a single-core cable to each lead. We use the UK colour system where the red is positive and black is neutral.
 9. Finally, cover the cables so they don't touch and short circuit each other. This is easily done with tape as shown, but heatshrink wrap will give it a more polished look.
 
+You can now connect the positive and negative lead of the pump to the respective connectors on the motors shield, as explained in the previous section.
+
 ### Shield stacking ###
 
 When using multiple shields, one final soldering step is required. As explained in the [Adafruit website][4], each should must have an address and this is set by soldering it into the shield. For the shields to work with the NanoJ-Fluidics software, each shield must be numbered sequentially, starting from 0. So, if 3 shields are required, one shield will be shield 0, another will be shield 1 and the final one will be shield 2. The shields can be stacked in any order, regardless of its address but we prefer to place first shield 0, then shield 1 then shield 2, and so on, which facilitates identification.
