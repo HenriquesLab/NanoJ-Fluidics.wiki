@@ -22,7 +22,19 @@ To connect each shield to a pump, we first take two male-female jumper wires and
 
 ### Installing cables on the pumps ###
 
-In progress
+The ribbon connector that comes with the lego pumps will have to be cut and wired properly to allow the pumps to be controlled with the arduino controller. The ribon cables are also a bit short and composed of lots of small thin cores, making them hard to connect to the arduino shields. We solder longer cables to these ends, making it easy to connect to the Arduino. This process is shown in the figure below.
+
+![][wiringPumps]
+
+1. First, cut the Lego connector at the end of the ribbon cable.
+2. The ribon cable consists of 4 smaller cables. Separate the ends of the cable from one another using a cutting device (like a scissor).
+3. The two outer cables are unused by us so we peel them and cut them out.
+4. Peel the two middle cables away from each other.
+5. Strip the ends of the cables. This is easy to do by first knicking the ends with a cutting device (like, say, the scissors mentioned above).
+6. The plastic then just be pulled away.
+7. It's important to figure out which cable is which. The cable at the top of this sub-figure is the positive lead and the bottom is the neutral lead.
+8. Solder a single-core cable to each lead. We use the UK colour system where the red is positive and black is neutral.
+9. Finally, cover the cables so they don't touch and short circuit each other. This is easily done with tape as shown, but heatshrink wrap will give it a more polished look.
 
 ### Shield stacking ###
 
@@ -37,4 +49,5 @@ You may now proceed to the [software installation][5] portion of the wiki.
   [3]: Files/motorWiring.bmp
   [4]: https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/stacking-shields
   [5]: Electronics-Software
+  [wiringPumps]: Files/WiringPumps.png
   
