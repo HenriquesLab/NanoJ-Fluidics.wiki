@@ -4,6 +4,7 @@
     * [Assembly][15]
     * [How to buy][4]
     * [Using the pumps][5]
+    * [Peristaltic pumps][peris]
 * [Electronics][7]
     * [Hardware][8]
     * [Software][9]
@@ -29,3 +30,4 @@
   [13]: GUI-Develop
   [14]: GUI-External-Control
   [15]: Pumpy-Assembly
+  [peris]: Pumpy-Peristaltic-Pumps
