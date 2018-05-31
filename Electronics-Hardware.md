@@ -1,3 +1,9 @@
+# Metal surfaces #
+
+_Please keep the controllers off metal surfaces!_
+
+One thing that must be kept in mind is that the Arduino controllers have unprotected connections at the bottom. If they are placed on top of a metal surface, this will short circuit some connections and the controller won't work. We haven't seen lasting damage occurring, but the controller won't do it's job.
+
 # Installing the shields #
 
 In our configuration, we are powering the Arduino, shields and Lego motors using a single power supply. To do this, each shield must have the Power Jumper set. A jumper comes with each shield and must be set as shown in the below picture:
