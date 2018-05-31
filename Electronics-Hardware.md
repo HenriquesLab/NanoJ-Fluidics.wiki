@@ -50,6 +50,10 @@ The ribbon connector that comes with the lego pumps will have to be cut and wire
 
 You can now connect the positive and negative lead of the pump to the respective connectors on the motors shield, as explained in the previous section.
 
+### Installing peristaltic pumps ###
+
+This process is simple and described in the [peristaltic pump page][peris].
+
 ### Shield stacking ###
 
 When using multiple shields, one final soldering step is required. As explained in the [Adafruit website][4], each should must have an address and this is set by soldering it into the shield. For the shields to work with the NanoJ-Fluidics software, each shield must be numbered sequentially, starting from 0. So, if 3 shields are required, one shield will be shield 0, another will be shield 1 and the final one will be shield 2. The shields can be stacked in any order, regardless of its address but we prefer to place first shield 0, then shield 1 then shield 2, and so on, which facilitates identification.
@@ -65,4 +69,5 @@ You may now proceed to the [software installation][5] portion of the wiki.
   [5]: Electronics-Software
   [wiringPumps]: Files/WiringPumps.png
   [wiringArduino]: Files/wiringArduino.png
+[peris]: Pumpy-Peristaltic-Pumps
   
