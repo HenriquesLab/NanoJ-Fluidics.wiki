@@ -20,7 +20,7 @@ The `Direct Pump Control` tab allows you to control a single pump directly. The 
 
 ### Peristaltic pumps ###
 
-As of the time of writing, the GUI assumes that all pumps are a syringe pump. If you are using a peristaltic pump, choose `Peristaltic` as the syringe type. This will make the maximum flow-rate 1 μl/second. Therefore, if you tell the pump to inject "10 μl" it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
+As of the time of writing, the GUI assumes that all pumps are a syringe pump. If you are using a [peristaltic pump][peris], choose `Peristaltic` as the syringe type. This will make the maximum flow-rate 1 μl/second. Therefore, if you tell the pump to inject "10 μl" it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
 
 ## Creating a sequential protocol ##
 ![](Files/sequential.png)
@@ -70,3 +70,4 @@ You can load and save protocols from the top buttons, if you wish to reuse the s
 [dpi]: GUI-Install#high-dpi-scaling-issue-when-running-as-a-stand-alone-application
 [peri]: GUI-Run#peristaltic-pumps
 [withdraw]: GUI-Run#withdrawal-step
+[peris]: Pumpy-Peristaltic-Pumps
