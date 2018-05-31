@@ -1,6 +1,6 @@
 # Metal surfaces #
 
-## _Please keep the controllers off metal surfaces!_ ##
+## Please keep the controllers off metal surfaces! ##
 
 One thing that must be kept in mind is that the Arduino controllers have unprotected connections at the bottom. If they are placed on top of a metal surface, this will short circuit some connections and the controller won't work. We haven't seen lasting damage occurring, but the controller won't do it's job while it's on the surface and until it's been reset.
 
