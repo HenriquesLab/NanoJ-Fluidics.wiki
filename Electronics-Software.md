@@ -5,7 +5,7 @@ Once all shields are soldered and stacked onto the Arduino, [the firmware][1] ne
 1. Install the [Arduino IDE][2]
 2. Install the [Adafruit Motorshield Library][motor]
 3. Download and decompress [the firmware][1]
-4. On the .ino file provided in the above download edit the line ```const int nShields = 4;``` to correspond to the number of shields you have installed
+4. On the .ino file provided in the above download, edit the line ```const int nShields = 4;``` to correspond to the number of shields you have installed
 5. Start the Arduino IDE and open .ino file provided in the above download
 6. Upload the firmware using the instructions called ["Upload a program"][3] on the Arduino website.
 
