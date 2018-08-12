@@ -8,7 +8,7 @@
     * [Peristaltic pumps][peris]
 * [Electronics][7]
     * [Hardware][8]
-    * [Software][9]
+    * [Firmware][9]
 * [Pump Control Software][10]
     * [Install][11]
     * [Run][12]
@@ -24,7 +24,7 @@
   [6]: Labware-Home
   [7]: Electronics-Home
   [8]: Electronics-Hardware
-  [9]: Electronics-Software
+  [9]: Electronics-Firmware
   [10]: GUI-Home
   [11]: GUI-Install
   [12]: GUI-Run

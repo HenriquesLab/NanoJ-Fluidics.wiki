@@ -32,7 +32,11 @@ You may need to readjust the liner actuators manually again before starting to p
 
 Single pumps tend not to be able to keep the large syringes (>10ml) in place. However, when we use the multiplexed pump array this is less of an issue, as the extra rigidity provided for the supports is enough to keep the syringes in place.
 
-  [pumpAssembly]: Pumpy-Assembly
-  [syringes]: Files/syringes.png
-  [software]: GUI-Run
+### Note for low volume syringes ###
+
+The plunger on the 1ml BD syringes can bend since the plastic isn't very strong. For lower volume plastic syringes, we  tend to prefer 2ml syringes.
+
+[pumpAssembly]: Pumpy-Assembly
+[syringes]: Files/syringes.png
+[software]: GUI-Run
   

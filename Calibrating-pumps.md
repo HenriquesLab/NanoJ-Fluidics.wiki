@@ -12,7 +12,9 @@ The most precise way of measuring the resulting liquid volume is to use an analy
 Please note that, if using a liquid other than water, then you will have to take the density of the liquid into account.
 
 ## Caveats
-It should be noted that there are a few things that can make the calibration unreliable. First, it should only be considered valid for liquids with a similar viscosity: a pump calibrated with water will give a different flow-rate with glycerol and vice-versa. Secondly, syringes with a larger internal diameter (i. e. 20 ml and up) will require a bit higher torque. Therefore, pumps calibrated with smaller syringes might not be as accurate with higher volume syringes and vice-versa.
+It should be noted that there are a few things that can make the calibration unreliable.
+* First, it should only be considered valid for liquids with a similar viscosity: a pump calibrated with water will give a different flow-rate with glycerol and vice-versa.
+* Second, syringes with a larger internal diameter (i. e. 20 ml and up) will require a bit higher torque. Therefore, pumps calibrated with smaller syringes might not be as accurate with higher volume syringes and vice-versa.
 
 # Calibration procedure
 
@@ -34,7 +36,7 @@ Once you have installed the GUI and are familiar with the usage instructions, yo
 ![Calibration set up from above](Files/calAbove.jpg)
 ![Calibration set up from front](Files/calFront.jpg)
 1. Tare the container.
-1. Using the calibration panel in the GUI (shown below), select the pump you wish to calibrate on the dropdown menu, at the top.
+1. Using the [calibration panel in the GUI][calGUI] (shown below), select the pump you wish to calibrate on the dropdown menu, at the top.
 ![Calibration GUI](Files/calGUI.png)
 1. Type in the amount of time `t` you wish to pump for (i.e. 10 seconds).
 1. Check in the analytical balance by how much the weight has increased and write it down.
@@ -53,3 +55,4 @@ Once you have installed the GUI and are familiar with the usage instructions, yo
 [connect]: GUI-Run#connecting-to-pumps
 [needles]: Labware-Home#syringe-needles
 [tubing]: Labware-Home#tubing
+[calGUI]: GUI-Run#calibrating-pumps
