@@ -23,7 +23,7 @@ The `Direct Pump Control` tab allows you to control a single pump directly. The 
 As of the time of writing, the GUI assumes that all pumps are a syringe pump. If you are using a [peristaltic pump][peris], choose `Peristaltic` as the syringe type. This will make the maximum flow-rate 1 μl/second. Therefore, if you tell the pump to inject "10 μl" it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
 
 ## Calibrating pumps ##
-![Calibration GUI](calGUI)
+![Calibration GUI](Files/calGUI.png)
 
 The `Pump Calibration` tab allows you to calibrate each individual Lego pump. You can find out more about the calibration procedure in the [calibration page][calibrate]. It is split into three sections:
 1. The top button row
@@ -88,4 +88,3 @@ You can load and save protocols from the top buttons, if you wish to reuse the s
 [withdraw]: GUI-Run#withdrawal-step
 [peris]: Pumpy-Peristaltic-Pumps
 [calibrate]: Calibrating-pumps
-[calGUI]: Files/calGUI.png
