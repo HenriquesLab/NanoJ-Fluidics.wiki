@@ -18,13 +18,25 @@ You can connect to as many controllers as you want, the GUI will identify them a
 
 The `Direct Pump Control` tab allows you to control a single pump directly. The pumps will be listed by the _sub-pump_ number as well as COM port, so you can identify which is which. The GUI need to know the size of the syringe to calculate the movement accordingly, so you have to choose the brand and size of syringe in the dropdown `Syringe`. The flow-rate will update accordingly and allow you to choose how fast/slow you want to go, how much volume to inject and whether to push on the plunger (`Infuse`) or to pull on it (`Withdraw`). Finally, you can then start and stop the pump movement from the respective buttons.
 
-## Calibrating pumps ##
-![Calibration GUI](Files/calGUI.png)
-
-
 ### Peristaltic pumps ###
 
 As of the time of writing, the GUI assumes that all pumps are a syringe pump. If you are using a [peristaltic pump][peris], choose `Peristaltic` as the syringe type. This will make the maximum flow-rate 1 μl/second. Therefore, if you tell the pump to inject "10 μl" it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
+
+## Calibrating pumps ##
+![Calibration GUI](calGUI)
+
+The `Pump Calibration` tab allows you to calibrate each individual Lego pump. You can find out more about the calibration procedure in the [calibration page][calibrate]. It is split into three sections:
+1. The top button row
+
+   The top button row allows you to load a previous calibration file, save the current calibration to a file and to reset the whole calibration table to each pump's default calibration value. Please note that whenever you type in a new calibration value, the GUI will try to remember those values when you start it again.
+
+2. The calibration row
+
+   This row allows you to start a specific pump for `x` amount of seconds. This feature is what allows you to determine what is the maximum flow-rate a pump can achieve for a given syringe internal diameter.
+
+3. The calibration table
+
+   The table shows all currently connected pumps, and their reference calibration values. For each pump, you can edit these values: The reference syringe diameter, the reference maximum flow-rate and the reference minimum flow-rate. These values can be user determined using the [calibration procedure][calibrate] and edited here. Otherwise, the pumps will use the default values shown on the table.
 
 ## Creating a sequential protocol ##
 ![](Files/sequential.png)
@@ -75,4 +87,5 @@ You can load and save protocols from the top buttons, if you wish to reuse the s
 [peri]: GUI-Run#peristaltic-pumps
 [withdraw]: GUI-Run#withdrawal-step
 [peris]: Pumpy-Peristaltic-Pumps
-[calibrate]: Calibrating-pumps
+[calibrate]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Calibrating-pumps
+[calGUI]: Files/calGUI.png
