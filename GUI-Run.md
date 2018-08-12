@@ -18,6 +18,10 @@ You can connect to as many controllers as you want, the GUI will identify them a
 
 The `Direct Pump Control` tab allows you to control a single pump directly. The pumps will be listed by the _sub-pump_ number as well as COM port, so you can identify which is which. The GUI need to know the size of the syringe to calculate the movement accordingly, so you have to choose the brand and size of syringe in the dropdown `Syringe`. The flow-rate will update accordingly and allow you to choose how fast/slow you want to go, how much volume to inject and whether to push on the plunger (`Infuse`) or to pull on it (`Withdraw`). Finally, you can then start and stop the pump movement from the respective buttons.
 
+## Calibrating pumps ##
+![Calibration GUI](Files/calGUI.png)
+
+
 ### Peristaltic pumps ###
 
 As of the time of writing, the GUI assumes that all pumps are a syringe pump. If you are using a [peristaltic pump][peris], choose `Peristaltic` as the syringe type. This will make the maximum flow-rate 1 μl/second. Therefore, if you tell the pump to inject "10 μl" it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
@@ -71,3 +75,4 @@ You can load and save protocols from the top buttons, if you wish to reuse the s
 [peri]: GUI-Run#peristaltic-pumps
 [withdraw]: GUI-Run#withdrawal-step
 [peris]: Pumpy-Peristaltic-Pumps
+[calibrate]: Calibrating-pumps
