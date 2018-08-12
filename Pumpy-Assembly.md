@@ -34,7 +34,7 @@ Once the actuators are fully retracted, they can be attached to the gears as sho
 
 ### Linking up the linear actuators ###
 
-The actuators now require supports to connect them both, which will link their motion.
+The actuators now require supports to connect them both, which will link their motion. Take good care to line them up properly, otherwise the pump might "disassemble itself" while in usage.
 
 [![](https://img.youtube.com/vi/9PAhd-Y3u1w/0.jpg)](https://www.youtube.com/watch?v=9PAhd-Y3u1w)
 
