@@ -12,7 +12,9 @@ The most precise way of measuring the resulting liquid volume is to use an analy
 Please note that, if using a liquid other than water, then you will have to take the density of the liquid into account.
 
 ## Caveats
-It should be noted that there are a few things that can make the calibration unreliable. First, it should only be considered valid for liquids with a similar viscosity: a pump calibrated with water will give a different flow-rate with glycerol and vice-versa. Secondly, syringes with a larger internal diameter (i. e. 20 ml and up) will require a bit higher torque. Therefore, pumps calibrated with smaller syringes might not be as accurate with higher volume syringes and vice-versa.
+It should be noted that there are a few things that can make the calibration unreliable.
+* First, it should only be considered valid for liquids with a similar viscosity: a pump calibrated with water will give a different flow-rate with glycerol and vice-versa.
+* Second, syringes with a larger internal diameter (i. e. 20 ml and up) will require a bit higher torque. Therefore, pumps calibrated with smaller syringes might not be as accurate with higher volume syringes and vice-versa.
 
 # Calibration procedure
 
