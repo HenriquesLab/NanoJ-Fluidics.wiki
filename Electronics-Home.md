@@ -31,7 +31,7 @@ Since this list includes items that can be bought from Amazon, this is as good a
 
 ### Installation ###
 
-Please follow the instructions on our [hardware][12] page, then follow the instructions on the [sofware][13] page.
+Please follow the instructions on our [hardware][12] page, then follow the instructions on the [firmware][13] page.
 
 
   [1]: https://www.arduino.cc/
@@ -46,5 +46,5 @@ Please follow the instructions on our [hardware][12] page, then follow the instr
   [10]: https://www.amazon.co.uk/Pieces-Rubber-Storage-Office-Supplies/dp/B071XL9KLP/ref=sr_1_1_sspa?s=officeproduct&ie=UTF8&qid=1510951776&sr=1-1-spons&keywords=rubber%20bands&psc=1
   [11]: https://www.adafruit.com/product/1150
   [12]: Electronics-Hardware
-  [13]: Electronics-Software
+  [13]: Electronics-Firmware
   
