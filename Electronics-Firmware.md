@@ -1,6 +1,6 @@
 ### Installing the firmware ###
 
-Once all shields are soldered and stacked onto the Arduino, [the firmware][1] needs to be installed. To do this:
+Once all shields are soldered and stacked onto the Arduino, [the firmware][firmware] needs to be installed. To do this:
 
 1. Install the [Arduino IDE][2]
 2. Install the [Adafruit Motorshield Library][motor]
