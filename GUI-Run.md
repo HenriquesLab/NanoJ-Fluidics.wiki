@@ -87,5 +87,5 @@ You can load and save protocols from the top buttons, if you wish to reuse the s
 [peri]: GUI-Run#peristaltic-pumps
 [withdraw]: GUI-Run#withdrawal-step
 [peris]: Pumpy-Peristaltic-Pumps
-[calibrate]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Calibrating-pumps
+[calibrate]: Calibrating-pumps
 [calGUI]: Files/calGUI.png
