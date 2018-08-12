@@ -1,4 +1,4 @@
-## Assembly ##
+# Assembly #
 
 This page shows all of the steps required to assemble a single lego pump. 
 
