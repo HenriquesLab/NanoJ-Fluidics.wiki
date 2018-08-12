@@ -64,9 +64,13 @@ The last step to finish the pumps is to wire them. This is explained in the [har
 
 The instructions are the same for multiple pump assemblies. The difference is that the base is different and supports are added to support multiple layers. See the [parts page][legoParts] for more information.
 
+# Calibration # 
+It's inevitable that there will be some variability between pumps. This means that after assembly, pumps are likely to need to be [calibrated][cali]
+
 [base]: Files/base.png
 [gears]: Files/gears.png
 [actuatorClamp]: Files/actuatorClamp.png
 [syringeHolder]: Files/syringeHolder.png
 [wiringPumps]: https://github.com/HenriquesLab/NanoJ-Fluidics/wiki/Electronics-Hardware#installing-cables-on-the-pumps
 [legoParts]:Pumpy-LEGO-parts
+[cali]: Calibrating-pumps
