@@ -1,6 +1,6 @@
 # Calibration
 
-There will be some variability in the torque between pumps in the torque they can apply. This means that they need to be calibrated to ensure that we can inject the correct volume.
+There will be some variability between pumps in the torque they can apply. This means that they need to be calibrated to ensure that we can inject the correct volume.
 
 ## Calibration procedure summary
 
