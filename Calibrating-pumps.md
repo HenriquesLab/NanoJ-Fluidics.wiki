@@ -31,15 +31,11 @@ Once you have installed the GUI and are familiar with the usage instructions, yo
 1. Connect the appropriate [needle][needle] and [tubing][tubing] to the syringe.
 1. Place a light container, like a weight boat in the analytical balance.
 1. Place the free end of the tubing so it is either gently touching the container or just above it. Try and secure it with tape to prevent vibrations from affecting the measurement. You can see our setup below:
-
 ![Calibration set up from above](Files/calAbove.jpg)
 ![Calibration set up from front](Files/calFront.jpg)
-
 1. Tare the container.
 1. Using the calibration panel in the GUI (shown below), select the pump you wish to calibrate on the dropdown menu, at the top.
-
 ![Calibration GUI](Files/calGUI.png)
-
 1. Type in the amount of time `t` you wish to pump for (i.e. 10 seconds).
 1. Check in the analytical balance by how much the weight has increased and write it down.
 1. Tare the analytical balance and repeat the measurement as many times as reasonable (5-10 is suggested).
