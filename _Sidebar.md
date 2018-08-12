@@ -5,6 +5,7 @@
     * [How to buy][4]
     * [Using the pumps][5]
     * [Peristaltic pumps][peris]
+    * [Calibrating pumps][cali]
 * [Electronics][7]
     * [Hardware][8]
     * [Software][9]
@@ -31,3 +32,4 @@
   [14]: GUI-External-Control
   [15]: Pumpy-Assembly
   [peris]: Pumpy-Peristaltic-Pumps
+  [cali]: Calibrating-pumps
