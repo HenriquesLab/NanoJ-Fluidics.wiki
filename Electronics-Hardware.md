@@ -60,13 +60,13 @@ When using multiple shields, one final soldering step is required. As explained 
 
 ### Software ###
 
-You may now proceed to the [software installation][5] portion of the wiki.
+You may now proceed to the [firmware installation][5] portion of the wiki.
 
   [1]: Files/powerJumper.jpg
   [2]: https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-headers
   [3]: Files/motorWiring.bmp
   [4]: https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/stacking-shields
-  [5]: Electronics-Software
+  [5]: Electronics-Firmware
   [wiringPumps]: Files/WiringPumps.png
   [wiringArduino]: Files/wiringArduino.png
 [peris]: Pumpy-Peristaltic-Pumps
