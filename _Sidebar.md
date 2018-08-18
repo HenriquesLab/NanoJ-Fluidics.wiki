@@ -15,6 +15,7 @@
     * [Develop][13]
     * [External control][14]
 * [Labware][6]
+* [Forum][forum]
  
   [1]: Home
   [2]: Pumpy-Home
@@ -33,3 +34,4 @@
   [15]: Pumpy-Assembly
   [peris]: Pumpy-Peristaltic-Pumps
   [cali]: Calibrating-pumps
+  [forum]: https://gitter.im/NanoJ-Fluidics
