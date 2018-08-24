@@ -7,5 +7,7 @@ Several researchers have developed 3D printed parts for pumpy, replacing some of
 ![][Files/MMeyer_Pumpy_1_0.png]
 
 CAD file: [1][MMeyers_Pumpy_1_0.stl] 
+Developer twitter profile: [2][@0mgem0]
 
 [1][https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_Pumpy_1_0.stl]
+[2][https://twitter.com/0mgem0]
