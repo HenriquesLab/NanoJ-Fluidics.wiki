@@ -13,7 +13,8 @@ NanoJ-Fluidics][10].
 This Wiki provides all the information necessary for researchers to reproduce their own systems and start performing fluidic experiments on their microscopes.
 
 ## Developers
-NanoJ-Fluidics is developed in a collaboration between the [Henriques][1] and [Leterrier][9] laboratories. 
+NanoJ-Fluidics is developed in a collaboration between the [Henriques][1] and [Leterrier][9] laboratories, with contributions from the community:
+  * [Matthew Meyer][@0mgem0]: 3D printed syringe pump body (see [section][3DPrint]).
 
   [1]: http://www.ucl.ac.uk/lmcb/users/ricardo-henriques
   [2]: http://www.ucl.ac.uk/lmcb/
@@ -25,3 +26,5 @@ NanoJ-Fluidics is developed in a collaboration between the [Henriques][1] and [L
   [8]: Files/PedroPumpsSample.png
   [9]: http://www.neurocytolab.org/
   [10]: https://www.biorxiv.org/content/early/2018/05/14/320416
+  [3DPrint]: Pumpy-3D-Printing
+  [@0mgem0]: https://twitter.com/0mgem0
