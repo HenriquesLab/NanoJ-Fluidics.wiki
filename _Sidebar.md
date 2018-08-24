@@ -1,6 +1,7 @@
 * [Home][1]
 * [Pumpy McPumpface][2]
     * [LEGO parts][3]
+    * [3D printing parts][3dPrint]
     * [Assembly][15]
     * [How to buy][4]
     * [Using the pumps][5]
@@ -35,3 +36,4 @@
   [peris]: Pumpy-Peristaltic-Pumps
   [cali]: Calibrating-pumps
   [forum]: https://gitter.im/NanoJ-Fluidics
+  [3dPrint]: Pumpy-3D-Printing
