@@ -18,7 +18,7 @@ We use the [large internal diameter tubing][tubing] to connect the pump to both 
 
 **Tip: You should label which port is the input and which port is the output on the pump. This will make it easier to reconnect the pump in future experiments.**
 
-[peri]: Files/base.png
+[peri]: Files/peristalticPump.jpeg
 [pump]: https://www.adafruit.com/product/1150
 [wiring]: Electronics-Hardware#installing-cables-on-the-shields
 [tubing]: Labware-Home#tubing
