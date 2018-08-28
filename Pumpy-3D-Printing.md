@@ -11,7 +11,7 @@ Follow our [Forum][forum] or [#Pumpy on twitter][hashtag] to join the discussion
 
 #### Examples: ####
 
-| [Matthew Meyers][mmeyer] | [Leo Saunders][lsaunders] |
+| [Matthew Meyer][mmeyer] | [Leo Saunders][lsaunders] |
 | :-----------: |:-------------:|
 | [![](Files/MMeyer_Pumpy_1_0_screenshot.png)](https://twitter.com/0mgem0/status/1032754184796352512) | [![](Files/LSaunders_Pumpy_1_0_screenshot.png)](https://twitter.com/MySaundersleo/status/1030578856904683520) |
 
