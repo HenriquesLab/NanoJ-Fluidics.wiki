@@ -1,6 +1,6 @@
 # 3D Printing Parts #
 
-Several researchers have developed 3D printed parts for pumpy, replacing some of the LEGO components. These have aimed to improve the stability of the syring pump units and the coupling with syring pump units. Below is a list of notorious contributions.
+Several researchers have developed 3D printed parts for pumpy, replacing some of the LEGO components. These have aimed to improve the stability of the syring pump units and the coupling with syringes. Below is a list of notorious contributions.
 
 Follow our [Forum][forum] or [#Pumpy on twitter][hashtag] to join the discussion and get the latest updates on 3D printed parts.
 
