@@ -1,4 +1,4 @@
-# Matthew Meyers 3D-Printed Design #
+# Matthew Meyer 3D-Printed Design #
 
 **From Matthew**: The 3D printed version of the main body is very sturdy and shows little risk of bending or breaking under any normal strain.  So far, 3DPumpy v1.1 uses less filament to print, provides greater vertical stability for the linear actuators, and has a v-slot as a universal way to insert syringes.  I am working on a way to stabilize the linear actuators in the horizontal position because we've noticed that they tend to shift back and forth with use. 
 
