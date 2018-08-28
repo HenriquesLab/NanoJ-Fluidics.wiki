@@ -6,7 +6,7 @@ We use the [Adafruit 12V peristaltic pump][pump] to remove liquid from the sampl
 
 You might notice that the pumps are rated for 12V but the common power supply we recommend is 9V (since this is the rating of the lego motors). This is fine, it only means it will pump a bit slower (and more quietly). They are very fast for our purposes anyway.
 
-To connect the pumps to a motor shield, simple solder a red cable to the positive lead of the pump (the one closest to the pumping inlet/outlet) and a black cable to the neutral lead. You can see t he positive lead in the image below labelled with a red mark. The outlet and inlet are also labelled in the image for your reference.
+To connect the pumps to a motor shield, simple solder a red cable to the positive lead of the pump (the one closest to the pumping inlet/outlet) and a black cable to the neutral lead. You can see the positive lead in the image below labelled with a red mark. The outlet and inlet are also labelled in the image for your reference.
 
 You can then connect the pump to the arduino as described in the [electronics section][wiring].
 
