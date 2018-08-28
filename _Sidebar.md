@@ -2,8 +2,8 @@
 * [Pumpy McPumpface][2]
     * [LEGO parts][3]
     * [3D printing parts][3dPrint]
-        * [Matthew Meyer design](Pumpy-3D-Printing-MMeyer)
-        * [Leo Saunders design](Pumpy-3D-Printing-LSaunders)
+        * [Matthew Meyer](Pumpy-3D-Printing-MMeyer)
+        * [Leo Saunders](Pumpy-3D-Printing-LSaunders)
     * [Assembly][15]
     * [How to buy][4]
     * [Using the pumps][5]
