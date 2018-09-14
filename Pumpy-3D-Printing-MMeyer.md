@@ -9,8 +9,8 @@
 
 | Main Body | 
 | :-------: |
-| [![](Files/MMeyers_Pumpy_1_0.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_Pumpy_1_0.stl) |
-| [MMeyers_Pumpy_1_0.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_Pumpy_1_0.stl) |
+| [![](Files/MMeyer_Pumpy_1_0.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_1_0.stl) |
+| [MMeyer_Pumpy_1_0.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_1_0.stl) |
 
 **_Note:_** click on images to see real-time rendering in github.
 
@@ -18,8 +18,8 @@
 
 | Main Body | Gears and Axis (Replaces these Lego parts) | V-Slot Syringe Adaptor |
 | :-------: |:--------------:| :------------:|
-| [![](Files/MMeyers_Pumpy_1_1beta.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_Pumpy_1_1beta.stl) | [![](Files/MMeyers_ReplacementForLegoPartsMinosLinearActuator_1_1beta.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_ReplacementForLegoPartsMinosLinearActuator_1_1beta.stl) | [![](Files/MMeyers_VSlotLegoAdaptor_1_1beta.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_VSlotLegoAdaptor_1_1beta.stl) |
-| [MMeyers_Pumpy_1_1beta.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_Pumpy_1_1beta.stl) | [MMeyers_ReplacementForLegoPartsMinosLinearActuator_1_1beta.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_ReplacementForLegoPartsMinosLinearActuator_1_1beta.stl) | [MMeyers_VSlotLegoAdaptor_1_1beta.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyers_VSlotLegoAdaptor_1_1beta.stl) |
+| [![](Files/MMeyer_Pumpy_1_1beta.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_1_1beta.stl) | [![](Files/MMeyer_ReplacementForLegoPartsMinosLinearActuator_1_1beta.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_ReplacementForLegoPartsMinosLinearActuator_1_1beta.stl) | [![](Files/MMeyer_VSlotLegoAdaptor_1_1beta.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_VSlotLegoAdaptor_1_1beta.stl) |
+| [MMeyer_Pumpy_1_1beta.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_1_1beta.stl) | [MMeyer_ReplacementForLegoPartsMinosLinearActuator_1_1beta.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_ReplacementForLegoPartsMinosLinearActuator_1_1beta.stl) | [MMeyer_VSlotLegoAdaptor_1_1beta.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_VSlotLegoAdaptor_1_1beta.stl) |
 
 **_Note:_** click on images to see real-time rendering in github.
 
