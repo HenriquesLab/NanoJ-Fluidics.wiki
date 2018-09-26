@@ -9,7 +9,7 @@
 
 | Main Body | 
 | :-------: |
-| [![](Files/3d Printing Parts/MMeyer_Pumpy_2_0.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_2_0.stl) |
+| [![](Files/MMeyer_Pumpy_2_0.png)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_2_0.stl) |
 | [MMeyer_Pumpy_2_0.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_2_0.stl) |
 
 **_Note:_** click on images to see real-time rendering in github.
