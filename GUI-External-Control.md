@@ -6,9 +6,11 @@ The GUI has been designed to be controlled through scripts as well as through th
 
 To get access to the GUI in a BeanShell script, you have to import the package and get a reference to the instance:
 
-`import nanoj.pumpControl.java.sequentialProtocol.GUI;`
+```
+import nanoj.pumpControl.java.sequentialProtocol.GUI;
 
-`seqProt = GUI.INSTANCE;`
+seqProt = GUI.INSTANCE;
+```
 
 Once this is done, you can access several functions. Most of these return some form of String value that can be used for debugging.
 
