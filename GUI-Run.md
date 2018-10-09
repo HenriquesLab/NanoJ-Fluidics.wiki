@@ -55,6 +55,7 @@ For each step you can define:
 1. A label to describe what the step will do (for your own reference)
 2. Whether or not to withdraw after. If the [`Withdraw between steps?`][withdraw] checkbox is turned on, this checkbox allows you to define that you don't want this to happen for this particular step (for example, this is useful if you want to apply a drug during live imaging).
 3. Time to wait between steps. The time starts counting from beginning of starting pumping.
+4. Whether or not the step requires the syringe to be exchanged before starting.
 4. The pump that will do the pumping.
 5. The flow-rate in μl/sec.
 6. The brand and size of the syringe. This is important is it's how the flow-rate and time to pump are determined.
@@ -71,7 +72,7 @@ One thing to note is that the time setting is different from the actual time it 
 
 ### Reusing the same pump / Exchanging syringes ###
 
-If you use the same pump on more than one step, then the GUI will ask you to confirm whether you'd like to proceed before pumping a second time with the same pump. You can do this by pressing the  `Syringe Ready`/`Syringe Not Ready` button at the top of  the GUI. This is a toggle button, meaning you can toggle between ready/not-ready and the text will always display the current state.
+If for a given step you want to use the same pump for different syringes, you can tick a checkbox on the relevant step and this will tell the GUI that, before the step starts, the user must confirm whether or not the syringe has been exchanged. You can do this by pressing the  `Syringe Ready`/`Syringe Not Ready` button at the top of  the GUI. This is a toggle button, meaning you can toggle between ready/not-ready and the text will always display the current state.
 
 This check allows you to do two things: make sure the syringes are not empty before proceeding; and if you would like to refill the current syringe (or exchange for a new one with different contents), this allows you to do so.
 
