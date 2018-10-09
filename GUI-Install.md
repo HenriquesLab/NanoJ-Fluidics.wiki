@@ -10,11 +10,11 @@ NanoJ-Fluidics provides a simple, but powerful graphical user interface (GUI) wh
 
 ### 2 - As a Micro-Manager Plugin ###
 
-_**A problem has been identified with the code that makes it no longer work with micro-manager directly. We're working to solve this.**_
-
 1. Download the `NanoJ-Fluidics_MM.zip` file from the [latest release section.][releases]
 2. Extract the contents from the zip file directly to the root of your Micro-Manager installation.
 3. You can access the GUI from Micro-Manager window and choosing the Plugins>NanoJ-Fluidics menu option.
+
+_Please note: due to an update to Micro-Manager, the Plugin System doesn't work anymore. Therefore the Harvard Pump plugin is currently not functional inside micro-manager._
 
 ### 3 - As a stand-alone application ###
 

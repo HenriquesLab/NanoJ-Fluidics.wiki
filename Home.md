@@ -14,8 +14,8 @@ This Wiki provides all the information necessary for researchers to reproduce th
 
 ## Developers
 NanoJ-Fluidics is developed in a collaboration between the [Henriques][1] and [Leterrier][9] laboratories, with contributions from the community:
-  * [Matthew Meyer][0mgem0]: 3D printed syringe pump body, v-slot adaptor, other parts (see [section](Pumpy-3D-Printing-MMeyer)).
-  * [Leo Saunders][MySaundersleo]: 3D printed syringe pump body (see [section](Pumpy-3D-Printing-LSaunders)).
+  * [Matthew Meyer][0mgem0] (La Jolla Institute of Allergy & Immunology's Microscopy Core): 3D printed syringe pump body, v-slot adaptor, other parts (see [section](Pumpy-3D-Printing-MMeyer)).
+  * [Leo Saunders][MySaundersleo] (University of Colorado Denver): 3D printed syringe pump body (see [section](Pumpy-3D-Printing-LSaunders)).
 
   [1]: http://www.ucl.ac.uk/lmcb/users/ricardo-henriques
   [2]: http://www.ucl.ac.uk/lmcb/
