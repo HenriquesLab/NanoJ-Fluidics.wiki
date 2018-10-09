@@ -72,7 +72,7 @@ One thing to note is that the time setting is different from the actual time it 
 
 ### Reusing the same pump / Exchanging syringes ###
 
-If for a given step you want to use the same pump for different syringes, you can tick a checkbox on the relevant step and this will tell the GUI that, before the step starts, the user must confirm whether or not the syringe has been exchanged. You can do this by pressing the  `Syringe Ready`/`Syringe Not Ready` button at the top of  the GUI. This is a toggle button, meaning you can toggle between ready/not-ready and the text will always display the current state.
+If for a given step you want to use the same pump for different syringes, you can tick a checkbox on the relevant step and this will tell the GUI that, before the step starts, the user must confirm whether or not the syringe has been exchanged. This is done by pressing the  `Syringe Ready`/`Syringe Not Ready` button at the top of  the GUI. This is a toggle button, meaning you can toggle between ready/not-ready and the text will always display the current state.
 
 This check allows you to do two things: make sure the syringes are not empty before proceeding; and if you would like to refill the current syringe (or exchange for a new one with different contents), this allows you to do so.
 
