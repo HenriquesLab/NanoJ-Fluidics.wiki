@@ -20,7 +20,7 @@ The `Direct Pump Control` tab allows you to control a single pump directly. The 
 
 ### Peristaltic pumps ###
 
-As of the time of writing, the GUI assumes that all pumps are a syringe pump. If you are using a [peristaltic pump][peris], choose `Peristaltic` as the syringe type. This will make the maximum flow-rate 1 μl/second. Therefore, if you tell the pump to inject "10 μl" it will actually just pump for 10 seconds, regardless of how much volume that actually amounts to.
+If you are using a [peristaltic pump][peris], choose `Peristaltic` as the syringe type. With peristaltic pumps, instead of entering a volume, users only need to enter how long they wish to pump for.
 
 ## Calibrating pumps ##
 ![Calibration GUI](Files/calGUI.png)
