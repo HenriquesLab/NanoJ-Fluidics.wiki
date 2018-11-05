@@ -34,6 +34,10 @@ Large internal diameter tubing:
 
 _Side note:_ The difference in diameter is because there is a maximum torque the motors can apply. The larger the ratio between the internal diameter of the syringe and the internal diameter of the tubing, the more torque the motor needs to apply. So, for the large diameter syringes, the tubing needs to have a larger internal diameter or the Lego motor will not be able to push on the plunger. The upshot is that larger diameter syringes will require a larger dead volume between them and the dish.
 
+#### Equillibrating temperature ###
+
+Thermal drift can occur When injecting room temperature liquid into a temperature controlled chamber. This can be solved by adding some extra length to the tubing and place it coiled inside the chamber. This will allow the liquid to equillibrate with the temperature in the chamber.
+
 ### Syringe needles ###
 
 We use 30G syringe needles ([VWR: 613-2011][3]) for the small internal diameter tubing and 21G needles ([VWR: 613-2023][3]) for large internal diameter tubing.
