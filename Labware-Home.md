@@ -36,7 +36,7 @@ _Side note:_ The difference in diameter is because there is a maximum torque the
 
 #### Equillibrating temperature ###
 
-Thermal drift can occur When injecting room temperature liquid into a temperature controlled chamber. This can be solved by adding some extra length to the tubing and place it coiled inside the chamber. This will allow the liquid to equillibrate with the temperature in the chamber.
+Thermal drift can occur when injecting room temperature liquid into a temperature controlled chamber. This can be solved by adding some extra length to the tubing and place it coiled inside the chamber. This will allow the liquid to equillibrate with the temperature in the chamber.
 
 ### Syringe needles ###
 
