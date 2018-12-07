@@ -46,6 +46,8 @@ Stops a specific pump (value from 1 to N connected pump). The index matches the 
 
 ### Full example script ###
 
-You can find an example script [in this folder of the source code][example].
+You can find an examples of scripts [in this folder][githubpage]. You will find a basic example of BeanShell script for interfacing with NanoJ-Fluidics along with the script used to carry out the acquisition described in the [paper][paperBioRxivPage].
 
-[example]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/beanshellScripts
+[githubpage]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/beanshellScripts
+[paperBioRxivPage]: https://www.biorxiv.org/content/early/2018/05/14/320416
+
