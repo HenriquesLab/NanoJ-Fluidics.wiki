@@ -74,7 +74,7 @@ The user-defined parameters are set between line 185 and line 227 of the code, a
 * ```rootDirName```: defines the root directory where the data will be saved. This path must exist.
 * ```myEmailAddress```: defines the email address to send the warning emails to during the acquisition.
 
-The email capability is enabled if a file called ```pumpyEmailCredentials.txt``` is present the root directory of the micro-manager, containing the **email address** and the **password** of the **Gmail** account used to **send** the email. For more information about how this is enabled here using JavaMail API, please find the info in this [page][JavaMailpage]. 
+The email capability is enabled if a file called ```pumpyEmailCredentials.txt``` is present the root directory of micro-manager, containing the **email address** and the **password** of the **Gmail** account used to **send** the email. For more information about how this is enabled here using JavaMail API, please find the info in this [page][JavaMailpage]. 
 
 [githubpage]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/beanshellScripts
 [paperBioRxivPage]: https://www.biorxiv.org/content/early/2018/05/14/320416
