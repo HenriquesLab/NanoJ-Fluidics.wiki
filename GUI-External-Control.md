@@ -58,7 +58,7 @@ The code is currently capable of:
 * **send email to the user**: this allows the user to receive emails warning about the key steps of the acquisition: when only one field-of-view remains to detect cell rounding before triggering the pumps, when all the required fields-of-view have detected cell rounding, when the pumps are activating and when the complete experiment is completed.
 
 The user-defined parameters are set between line 185 and line 227 of the code, as follows:
-* **prePumpChannels**: defines the channels acquired in the and the pre-pumps acquisition as well as order in which they are acquired in.
+* ```prePumpChannels```: defines the channels acquired in the and the pre-pumps acquisition as well as order in which they are acquired in.
 * **allExposuresPrePump**: defines their respective exposure times.
 * **timeIntervals**: defines the number of seconds to wait between two consecutive time points. If the time necessary to acquire all the defined fields-of-view is longer than timeIntervals, then the acquisition will loop through the fields-of-view as quickly as possible.
 * **nFramesMax**: defines the maximum number of frames to acquire before triggering the pumps. This ensures that the experiment moves to the next stage even if sufficient cell rounding does not occur.
