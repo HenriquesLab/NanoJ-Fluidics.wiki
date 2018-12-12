@@ -51,12 +51,21 @@ You can find an examples of scripts [in this folder][githubpage]. You will find 
 The example _cellRoundingLive2Fix.bsh_ was used to perform the experiments described in Fig. S8 / Supplementary Note S6 / Movie S3 of the Pumpy paper.
 
 The code is currently capable of:
-* **pre-pumps acquisition**: time-course multi-channel multi-position imaging, with focus lock using PFS of the Nikon body on which it was developed. The multi-position can be set in the multi-dimension acquisition of micro-manager. The code will use these positions automatically
-* **detect cell rounding**: in each field-of-view, cell rounding is detected by Otsu thresholding and calculation of the average circularity of all objects detected in the field-of-view
-* **trigger pump sequence**: as pre-defined in the NanoJ-Fluidics GUI of micro-manager
-* *post-pumps acquisition**: time-course multi-channel multi-position **z-stack** imaging, with focus lock using PFS of the Nikon body on which it was developed. 
+* **pre-pumps acquisition**: time-course multi-channel multi-position imaging, with focus lock using PFS of the Nikon body on which it was developed. The multi-position can be set in the multi-dimension acquisition of micro-manager. The code will use these positions automatically.
+* **detect cell rounding**: in each field-of-view, cell rounding is detected by [Otsu thresholding][ImageJAutoThresholdpage] and calculation of the average [circularity][ImageJmeasurementpage] of all objects detected in the field-of-view.
+* **trigger pump sequence**: as pre-defined in the NanoJ-Fluidics GUI of micro-manager.
+* **post-pumps acquisition**: time-course multi-channel multi-position **z-stack** imaging, with focus lock using PFS of the Nikon body on which it was developed. 
 
+The user-defined parameters are set between line 185 and line 227 of the code, as follows:
+* prePumpChannels: defines the channels acquired in the and the pre-pumps acquisition as well as order in which they are acquired in.
+* allExposuresPrePump: defines their respective exposure times.
+* timeIntervals: defines the number of seconds to wait between two consecutive time points. If the time necessary to acquire all the defined fields-of-view is longer than timeIntervals, then the acquisition will loop through the fields-of-view as quickly as possible.
+* nFramesMax: defines the maximum number of frames to acquire before triggering the pumps. This ensures that the experiment moves to the next stage even if sufficient cell rounding does not occur.
+* minFraction: define the minimum fraction of fields-of-view to detect cell rounding before triggering the pumps. For instance, if minFraction = 0.25, and 50 fields-of-view were defined, then a minimum of 13 fields-of-view need to detect cell rounding before triggering the pumps.
+* thresholdCircularity: defines the minimum average circularity 
 
 
 [githubpage]: https://github.com/HenriquesLab/NanoJ-Fluidics/tree/master/beanshellScripts
 [paperBioRxivPage]: https://www.biorxiv.org/content/early/2018/05/14/320416
+[ImageJmeasurementpage]: https://imagej.nih.gov/ij/docs/menus/analyze.html
+[ImageJAutoThresholdpage]: https://imagej.net/Auto_Threshold
