@@ -66,6 +66,7 @@ The user-defined parameters are set between line 185 and line 227 of the code, a
 * ```nFramesMax```: defines the maximum number of frames to acquire before triggering the pumps. This ensures that the experiment moves to the next stage even if sufficient cell rounding does not occur.
 * ```minFraction```: define the minimum fraction of fields-of-view to detect cell rounding before triggering the pumps. For instance, if minFraction = 0.25, and 50 fields-of-view were defined, then a minimum of 13 fields-of-view need to detect cell rounding before triggering the pumps.
 * ```thresholdCircularity```: defines the minimum average circularity in a specific field-of-view necessary for it to detect cell rounding. Exceeding this value once is sufficient for this field-of-view to be declared as having detected cell rounding.
+* ```channelNumberForAnalysis```: defines which channel in the acquisition to use for event triggering detection (NB: this is 0-based, therefore the first channel is channel 0);
 * ```waitingPostImageTrigger```: defines the amount of time to wait before activating the pumps once the event has triggered for a sufficient number of fields-of-view. During that waiting time, the pre-pumps acquisition carries on.
 * ```postPumpChannels``` and ```allExposuresPostPump```: define channels and exposure times for the post-pumps acquisition.
 * ```timeIntervalsPostPump``` and ```nFramesPostPump```: define the duration between time points and the number of time frames to acquire in the post-pumps acquisition.
