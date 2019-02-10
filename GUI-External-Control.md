@@ -50,7 +50,7 @@ You can find the example script _NanoJ-Fluidics.bsh_ [in this folder][githubpage
 
 ### Full example script used for unsupervised live-to-fixed acquisition ###
 
-The example _cellRoundingLive2Fix.bsh_ which was used to perform the experiments described in Fig. S8 / Supplementary Note S6 / Movie S3 of our [paper][paperBioRxivPage], can be found [here][githubpage]. 
+The example _cellRoundingLive2Fix.bsh_ which was used to perform the experiments described in Fig. 2 / Supplementary Movie 2 of our [paper][paperBioRxivPage], can be found [here][githubpage]. 
 
 The code is currently capable of:
 * **pre-pumps acquisition**: time-course multi-channel multi-position imaging, with focus lock using PFS of the Nikon body on which it was developed. The multi-position can be set in the multi-dimension acquisition of micro-manager. The code will use these positions automatically.
