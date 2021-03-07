@@ -16,28 +16,26 @@
 
 #### Other Parts ####
 
-| Drippy Pumpy | Skeleton Pumpy | Puppy Pumpy | 60mL BD Syringe Linear-Actuator Adapter | 10mL BD Syringe Linear-Actuator Adapter | 5mL BD Syringe Linear-Actuator Adapter | 3mL BD Syringe Linear-Actuator Adapter | Linear Actuator Stabilizer | V-Slot Syringe Adapter | Printing Calibration Brick |
-| :-------: |:--------------:| :------------:|
-| [![](Files/MMeyer_DrippyPumpy_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_DrippyPumpy_2_5.stl) | [![]
-(Files/MMeyer_SkeletonPumpy_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_SkeletonPumpy_2_5.stl) | [![]
-(Files/MMeyer_PuppyPumpy_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_PuppyPumpy_2_5.stl) | [![]
-(Files/MMeyer_Pumpy_BD60ml_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD60ml_2_5.stl) | [![]
-(Files/MMeyer_Pumpy_BD10ml_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD10ml_2_5.stl) | [![]
-(Files/MMeyer_Pumpy_BD5ml_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD5ml_2_5.stl) | [![]
-(Files/MMeyer_Pumpy_BD3ml_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD3ml_2_5.stl) | [![]
-(Files/MMeyer_Pumpy_LinearActuatorStabilizer_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_LinearActuatorStabilizer_2_5.stl) | [![]
-(Files/MMeyer_Pumpy_VSlot_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_VSlot_2_5.stl) | [![] 
-(Files/MMeyer_Pumpy_PrintingCalibrationBrick_2_5.stl)](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_PrintingCalibrationBrick_2_5.stl) |
-| [MMeyer_DrippyPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_DrippyPumpy_2_5.stl) |
-[MMeyer_SkeletonPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_SkeletonPumpy_2_5.stl) |
-[MMeyer_PuppyPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_PuppyPumpy_2_5.stl) |
-[MMeyer_Pumpy_BD60ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD60ml_2_5.stl) |
-[MMeyer_Pumpy_BD10ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD10ml_2_5.stl) |
-[MMeyer_Pumpy_BD5ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD5ml_2_5.stl) |
-[MMeyer_Pumpy_BD3ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD3ml_2_5.stl) |
-[MMeyer_Pumpy_LinearActuatorStabilizer_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_LinearActuatorStabilizer_2_5.stl) |
-[MMeyer_Pumpy_VSlot_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_VSlot_2_5.stl) |
-[MMeyer_Pumpy_PrintingCalibrationBrick_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_PrintingCalibrationBrick_2_5.stl) |
+* [MMeyer_DrippyPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_DrippyPumpy_2_5.stl) 
+* [MMeyer_SkeletonPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_SkeletonPumpy_2_5.stl)
+* [MMeyer_PuppyPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_PuppyPumpy_2_5.stl)
+* [MMeyer_Pumpy_BD60ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD60ml_2_5.stl)
+* [MMeyer_Pumpy_BD10ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD10ml_2_5.stl)
+* [MMeyer_Pumpy_BD5ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD5ml_2_5.stl)
+* [MMeyer_Pumpy_BD3ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD3ml_2_5.stl)
+* [MMeyer_Pumpy_LinearActuatorStabilizer_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_LinearActuatorStabilizer_2_5.stl)
+* [MMeyer_Pumpy_VSlot_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_VSlot_2_5.stl)
+* [MMeyer_Pumpy_PrintingCalibrationBrick_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_PrintingCalibrationBrick_2_5.stl) 
+* [MMeyer_DrippyPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_DrippyPumpy_2_5.stl) 
+* [MMeyer_SkeletonPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_SkeletonPumpy_2_5.stl) 
+* [MMeyer_PuppyPumpy_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_PuppyPumpy_2_5.stl) 
+* [MMeyer_Pumpy_BD60ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD60ml_2_5.stl) 
+* [MMeyer_Pumpy_BD10ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD10ml_2_5.stl) 
+* [MMeyer_Pumpy_BD5ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD5ml_2_5.stl) 
+* [MMeyer_Pumpy_BD3ml_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_BD3ml_2_5.stl) 
+* [MMeyer_Pumpy_LinearActuatorStabilizer_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_LinearActuatorStabilizer_2_5.stl) 
+* [MMeyer_Pumpy_VSlot_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_VSlot_2_5.stl) 
+* [MMeyer_Pumpy_PrintingCalibrationBrick_2_5.stl](https://github.com/HenriquesLab/NanoJ-Fluidics/blob/master/Files/3D%20Printing%20Parts/MMeyer_Pumpy_PrintingCalibrationBrick_2_5.stl) 
 
 **_Note:_** click on images to see real-time rendering in github.
 
